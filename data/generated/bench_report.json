@@ -1,0 +1,100 @@
+{
+  "core": "0",
+  "runs": 3,
+  "idle_rss_kb": 17308,
+  "idle_peak_rss_kb": 17224,
+  "archive_times_seconds": [
+    27.682332150998263,
+    27.512757714001054,
+    26.81072984599814
+  ],
+  "baseline_times_seconds": [
+    69.38002155100185,
+    67.38633920199936,
+    65.06515790900085
+  ],
+  "archive_median_seconds": 27.512757714001054,
+  "baseline_median_seconds": 67.38633920199936,
+  "median_ratio": 0.40828390501415973,
+  "time_requirement_archive_le_half_baseline": true,
+  "memory": [
+    {
+      "run": 0,
+      "peak_rss_kb": 40396,
+      "sampled_max_vmrss_kb": 35264,
+      "delta_peak_vs_idle_vmrss_kb": 23088,
+      "delta_sampled_vs_idle_vmrss_kb": 17956,
+      "within_32mib": true
+    },
+    {
+      "run": 1,
+      "peak_rss_kb": 40328,
+      "sampled_max_vmrss_kb": 35192,
+      "delta_peak_vs_idle_vmrss_kb": 23020,
+      "delta_sampled_vs_idle_vmrss_kb": 17884,
+      "within_32mib": true
+    },
+    {
+      "run": 2,
+      "peak_rss_kb": 40336,
+      "sampled_max_vmrss_kb": 35200,
+      "delta_peak_vs_idle_vmrss_kb": 23028,
+      "delta_sampled_vs_idle_vmrss_kb": 17892,
+      "within_32mib": true
+    }
+  ],
+  "memory_requirement_delta_le_32MiB": true,
+  "digest_consistent_across_runs_and_versions": true,
+  "digest": {
+    "decision": "inspect",
+    "coverage": 1.0,
+    "observed_seconds": 14400.0,
+    "incident_counts": {
+      "bearing_alarm": 5,
+      "fan_chime": 4
+    },
+    "sources": [
+      [
+        "collector-long",
+        "shift-4h-4k"
+      ],
+      [
+        "collector-long",
+        "shift-4h-4k"
+      ],
+      [
+        "collector-long",
+        "shift-4h-4k"
+      ],
+      [
+        "collector-long",
+        "shift-4h-4k"
+      ],
+      [
+        "collector-long",
+        "shift-4h-4k"
+      ],
+      [
+        "collector-long",
+        "shift-4h-4k"
+      ],
+      [
+        "collector-long",
+        "shift-4h-4k"
+      ],
+      [
+        "collector-long",
+        "shift-4h-4k"
+      ],
+      [
+        "collector-long",
+        "shift-4h-4k"
+      ],
+      [
+        "collector-short",
+        "overlap-1m-8k"
+      ]
+    ]
+  },
+  "passed": true
+}

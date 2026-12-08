@@ -70,4 +70,9 @@ def run(case):
 
 
 if __name__ == '__main__':
+    if len(sys.argv) > 1 and sys.argv[1] == 'archive':
+        # 归档 WAV 流式巡检：python3 -m examples.demo archive <job.json>
+        # 或 python3 -m examples.demo archive audit --model ... --wav ...
+        from reedcall_acoustics.archive import main as archive_main
+        raise SystemExit(archive_main(sys.argv[2:]))
     print(json.dumps(run(sys.argv[1]), ensure_ascii=False, indent=2))

@@ -1,0 +1,714 @@
+{
+  "checks": [
+    {
+      "name": "weak_threshold_4k/noise_floor",
+      "ok": true,
+      "detail": "ref=0.025 arc=0.025 diff=0.000e+00"
+    },
+    {
+      "name": "weak_threshold_4k/all_frame_label_reason_exact",
+      "ok": true,
+      "detail": "frames=624 mismatches=0 conf_max_diff=2.220e-16 energy_max_diff=0.000e+00"
+    },
+    {
+      "name": "weak_threshold_4k/frame_confidence_tol",
+      "ok": true,
+      "detail": "max_diff=2.220e-16"
+    },
+    {
+      "name": "weak_threshold_4k/events_label_halfopen_boundaries",
+      "ok": true,
+      "detail": "ref_count=2 arc_count=2 details=[{\"label\": \"bearing_alarm\", \"ref\": [8.016, 8.976, 0.9720216993613459], \"arc\": [8.016, 8.976, 0.9720216993613459], \"boundary_exact\": true, \"conf_diff\": 0.0}, {\"label\": \"bearing_alarm\", \"ref\": [13.968, 14.544, 0.9069592261408714], \"arc\": [13.968, 14.544, 0.9069592261408714], \"boundary_exact\": true, \"conf_diff\": 0.0}]"
+    },
+    {
+      "name": "same_prefix_quiet_tail_4k/noise_floor",
+      "ok": true,
+      "detail": "ref=0.025 arc=0.025 diff=0.000e+00"
+    },
+    {
+      "name": "same_prefix_quiet_tail_4k/all_frame_label_reason_exact",
+      "ok": true,
+      "detail": "frames=499 mismatches=0 conf_max_diff=1.998e-15 energy_max_diff=0.000e+00"
+    },
+    {
+      "name": "same_prefix_quiet_tail_4k/frame_confidence_tol",
+      "ok": true,
+      "detail": "max_diff=1.998e-15"
+    },
+    {
+      "name": "same_prefix_quiet_tail_4k/events_label_halfopen_boundaries",
+      "ok": true,
+      "detail": "ref_count=1 arc_count=1 details=[{\"label\": \"bearing_alarm\", \"ref\": [1.968, 2.544, 0.9121211607844678], \"arc\": [1.968, 2.544, 0.9121211607844677], \"boundary_exact\": true, \"conf_diff\": 1.1102230246251565e-16}]"
+    },
+    {
+      "name": "same_prefix_noisy_tail_4k/noise_floor",
+      "ok": true,
+      "detail": "ref=0.05417761700520658 arc=0.05417761700520658 diff=0.000e+00"
+    },
+    {
+      "name": "same_prefix_noisy_tail_4k/all_frame_label_reason_exact",
+      "ok": true,
+      "detail": "frames=499 mismatches=0 conf_max_diff=1.998e-15 energy_max_diff=0.000e+00"
+    },
+    {
+      "name": "same_prefix_noisy_tail_4k/frame_confidence_tol",
+      "ok": true,
+      "detail": "max_diff=1.998e-15"
+    },
+    {
+      "name": "same_prefix_noisy_tail_4k/events_label_halfopen_boundaries",
+      "ok": true,
+      "detail": "ref_count=2 arc_count=2 details=[{\"label\": \"bearing_alarm\", \"ref\": [1.968, 2.544, 0.9121211607844678], \"arc\": [1.968, 2.544, 0.9121211607844677], \"boundary_exact\": true, \"conf_diff\": 1.1102230246251565e-16}, {\"label\": \"bearing_alarm\", \"ref\": [6.0, 16.0, 0.6957252052876106], \"arc\": [6.0, 16.0, 0.6957252052876106], \"boundary_exact\": true, \"conf_diff\": 0.0}]"
+    },
+    {
+      "name": "bridge_gap_4k/noise_floor",
+      "ok": true,
+      "detail": "ref=0.025 arc=0.025 diff=0.000e+00"
+    },
+    {
+      "name": "bridge_gap_4k/all_frame_label_reason_exact",
+      "ok": true,
+      "detail": "frames=132 mismatches=0 conf_max_diff=4.441e-16 energy_max_diff=0.000e+00"
+    },
+    {
+      "name": "bridge_gap_4k/frame_confidence_tol",
+      "ok": true,
+      "detail": "max_diff=4.441e-16"
+    },
+    {
+      "name": "bridge_gap_4k/events_label_halfopen_boundaries",
+      "ok": true,
+      "detail": "ref_count=1 arc_count=1 details=[{\"label\": \"bearing_alarm\", \"ref\": [1.008, 1.232, 0.8057982727915183], \"arc\": [1.008, 1.232, 0.8057982727915184], \"boundary_exact\": true, \"conf_diff\": 1.1102230246251565e-16}]"
+    },
+    {
+      "name": "collector_mic_a_4k/noise_floor",
+      "ok": true,
+      "detail": "ref=0.025 arc=0.025 diff=0.000e+00"
+    },
+    {
+      "name": "collector_mic_a_4k/all_frame_label_reason_exact",
+      "ok": true,
+      "detail": "frames=936 mismatches=0 conf_max_diff=2.220e-16 energy_max_diff=0.000e+00"
+    },
+    {
+      "name": "collector_mic_a_4k/frame_confidence_tol",
+      "ok": true,
+      "detail": "max_diff=2.220e-16"
+    },
+    {
+      "name": "collector_mic_a_4k/events_label_halfopen_boundaries",
+      "ok": true,
+      "detail": "ref_count=3 arc_count=3 details=[{\"label\": \"bearing_alarm\", \"ref\": [14.96, 15.536, 0.9206156691643962], \"arc\": [14.96, 15.536, 0.9206156691643962], \"boundary_exact\": true, \"conf_diff\": 0.0}, {\"label\": \"fan_chime\", \"ref\": [20.976, 21.424, 0.8883035206539204], \"arc\": [20.976, 21.424, 0.8883035206539204], \"boundary_exact\": true, \"conf_diff\": 0.0}, {\"label\": \"bearing_alarm\", \"ref\": [25.968, 26.544, 0.9069592261408714], \"arc\": [25.968, 26.544, 0.9069592261408714], \"boundary_exact\": true, \"conf_diff\": 0.0}]"
+    },
+    {
+      "name": "collector_mic_b_8k/noise_floor",
+      "ok": true,
+      "detail": "ref=0.025 arc=0.025 diff=0.000e+00"
+    },
+    {
+      "name": "collector_mic_b_8k/all_frame_label_reason_exact",
+      "ok": true,
+      "detail": "frames=1874 mismatches=0 conf_max_diff=1.110e-16 energy_max_diff=2.609e-15"
+    },
+    {
+      "name": "collector_mic_b_8k/frame_confidence_tol",
+      "ok": true,
+      "detail": "max_diff=1.110e-16"
+    },
+    {
+      "name": "collector_mic_b_8k/events_label_halfopen_boundaries",
+      "ok": true,
+      "detail": "ref_count=2 arc_count=2 details=[{\"label\": \"bearing_alarm\", \"ref\": [4.976, 5.52, 0.7170892363667996], \"arc\": [4.976, 5.52, 0.7170892363667996], \"boundary_exact\": true, \"conf_diff\": 0.0}, {\"label\": \"fan_chime\", \"ref\": [17.008, 17.392, 0.16786436943967126], \"arc\": [17.008, 17.392, 0.16786436943967126], \"boundary_exact\": true, \"conf_diff\": 0.0}]"
+    },
+    {
+      "name": "tail1_4k/noise_floor",
+      "ok": true,
+      "detail": "ref=0.025 arc=0.025 diff=0.000e+00"
+    },
+    {
+      "name": "tail1_4k/all_frame_label_reason_exact",
+      "ok": true,
+      "detail": "frames=78 mismatches=0 conf_max_diff=0.000e+00 energy_max_diff=0.000e+00"
+    },
+    {
+      "name": "tail1_4k/frame_confidence_tol",
+      "ok": true,
+      "detail": "max_diff=0.000e+00"
+    },
+    {
+      "name": "tail1_4k/events_label_halfopen_boundaries",
+      "ok": true,
+      "detail": "ref_count=1 arc_count=1 details=[{\"label\": \"bearing_alarm\", \"ref\": [1.008, 1.552, 0.9483481453285845], \"arc\": [1.008, 1.552, 0.9483481453285845], \"boundary_exact\": true, \"conf_diff\": 0.0}]"
+    },
+    {
+      "name": "tail37_4k/noise_floor",
+      "ok": true,
+      "detail": "ref=0.025 arc=0.025 diff=0.000e+00"
+    },
+    {
+      "name": "tail37_4k/all_frame_label_reason_exact",
+      "ok": true,
+      "detail": "frames=78 mismatches=0 conf_max_diff=0.000e+00 energy_max_diff=0.000e+00"
+    },
+    {
+      "name": "tail37_4k/frame_confidence_tol",
+      "ok": true,
+      "detail": "max_diff=0.000e+00"
+    },
+    {
+      "name": "tail37_4k/events_label_halfopen_boundaries",
+      "ok": true,
+      "detail": "ref_count=1 arc_count=1 details=[{\"label\": \"bearing_alarm\", \"ref\": [1.008, 1.552, 0.9483481453285845], \"arc\": [1.008, 1.552, 0.9483481453285845], \"boundary_exact\": true, \"conf_diff\": 0.0}]"
+    },
+    {
+      "name": "tail127_4k/noise_floor",
+      "ok": true,
+      "detail": "ref=0.025 arc=0.025 diff=0.000e+00"
+    },
+    {
+      "name": "tail127_4k/all_frame_label_reason_exact",
+      "ok": true,
+      "detail": "frames=79 mismatches=0 conf_max_diff=0.000e+00 energy_max_diff=0.000e+00"
+    },
+    {
+      "name": "tail127_4k/frame_confidence_tol",
+      "ok": true,
+      "detail": "max_diff=0.000e+00"
+    },
+    {
+      "name": "tail127_4k/events_label_halfopen_boundaries",
+      "ok": true,
+      "detail": "ref_count=1 arc_count=1 details=[{\"label\": \"bearing_alarm\", \"ref\": [1.008, 1.552, 0.9483481453285845], \"arc\": [1.008, 1.552, 0.9483481453285845], \"boundary_exact\": true, \"conf_diff\": 0.0}]"
+    },
+    {
+      "name": "tiny_4k/noise_floor",
+      "ok": true,
+      "detail": "ref=0.025 arc=0.025 diff=0.000e+00"
+    },
+    {
+      "name": "tiny_4k/all_frame_label_reason_exact",
+      "ok": true,
+      "detail": "frames=0 mismatches=0 conf_max_diff=0.000e+00 energy_max_diff=0.000e+00"
+    },
+    {
+      "name": "tiny_4k/frame_confidence_tol",
+      "ok": true,
+      "detail": "max_diff=0.000e+00"
+    },
+    {
+      "name": "tiny_4k/events_label_halfopen_boundaries",
+      "ok": true,
+      "detail": "ref_count=0 arc_count=0 details=[]"
+    },
+    {
+      "name": "threshold/weak_below_side_is_quiet",
+      "ok": true,
+      "detail": "below-side quiet frames=31"
+    },
+    {
+      "name": "threshold/weak_above_side_is_bearing",
+      "ok": true,
+      "detail": "above-side bearing frames=21"
+    },
+    {
+      "name": "prefix_pair/floors_follow_whole_recording",
+      "ok": true,
+      "detail": "floor_a=0.025 floor_b=0.05417761700520658"
+    },
+    {
+      "name": "prefix_pair/same_prefix_quiet_tail_4k/shared_anchor_event",
+      "ok": true,
+      "detail": "[{\"label\": \"bearing_alarm\", \"start\": 1.968, \"end\": 2.544, \"confidence\": 0.9121211607844678}]"
+    },
+    {
+      "name": "prefix_pair/same_prefix_noisy_tail_4k/shared_anchor_event",
+      "ok": true,
+      "detail": "[{\"label\": \"bearing_alarm\", \"start\": 1.968, \"end\": 2.544, \"confidence\": 0.9121211607844678}, {\"label\": \"bearing_alarm\", \"start\": 6.0, \"end\": 16.0, \"confidence\": 0.6957252052876106}]"
+    },
+    {
+      "name": "bridge/fixture_has_single_quiet_gap",
+      "ok": true,
+      "detail": "{\"found\": true, \"burst_len\": 192, \"gap_samples\": 320, \"amplitude\": 0.35, \"gap_frame_span\": [34, 35], \"frame_count\": 132}"
+    },
+    {
+      "name": "bridge/events_match_after_bridge",
+      "ok": true,
+      "detail": "ref_events=[{\"label\": \"bearing_alarm\", \"start\": 1.008, \"end\": 1.232, \"confidence\": 0.8057982727915183}]"
+    },
+    {
+      "name": "tail/tiny_under_one_window_zero_frames",
+      "ok": true,
+      "detail": "{\"frame_count\": 0, \"ref_floor\": 0.025, \"arc_floor\": 0.025}"
+    },
+    {
+      "name": "tail/tail1_4k/exact_parity",
+      "ok": true,
+      "detail": "frames=78 floor_diff=0.00e+00"
+    },
+    {
+      "name": "tail/tail37_4k/exact_parity",
+      "ok": true,
+      "detail": "frames=78 floor_diff=0.00e+00"
+    },
+    {
+      "name": "tail/tail127_4k/exact_parity",
+      "ok": true,
+      "detail": "frames=79 floor_diff=0.00e+00"
+    },
+    {
+      "name": "overlap/decision",
+      "ok": true,
+      "detail": "ref=inspect arc=inspect"
+    },
+    {
+      "name": "overlap/observed_seconds",
+      "ok": true,
+      "detail": "ref=30.0 arc=30.0"
+    },
+    {
+      "name": "overlap/coverage",
+      "ok": true,
+      "detail": "ref=1.0 arc=1.0"
+    },
+    {
+      "name": "overlap/incident_boundaries",
+      "ok": true,
+      "detail": "{\"bearing_alarm\": [{\"started\": \"2026-12-08T00:00:14.960000+00:00\", \"ended\": \"2026-12-08T00:00:15.536000+00:00\", \"strongest_confidence\": 0.9206156691643962, \"sources\": [[\"mic-a\", \"collector-mic-a-4k\"], [\"mic-b\", \"collector-mic-b-8k\"]]}, {\"started\": \"2026-12-08T00:00:25.968000+00:00\", \"ended\": \"2026-12-08T00:00:26.544000+00:00\", \"strongest_confidence\": 0.9069592261408714, \"sources\": [[\"mic-a\", \"collector-mic-a-4k\"]]}], \"fan_chime\": [{\"started\": \"2026-12-08T00:00:20.976000+00:00\", \"ended\": \"2026-12-08T00:00:21.424000+00:00\", \"strongest_confidence\": 0.8883035206539204, \"sources\": [[\"mic-a\", \"collector-mic-a-4k\"]]}]}"
+    },
+    {
+      "name": "overlap/merged_sources",
+      "ok": true,
+      "detail": "ref={\"bearing_alarm\": [{\"started\": \"2026-12-08T00:00:14.960000+00:00\", \"ended\": \"2026-12-08T00:00:15.536000+00:00\", \"strongest_confidence\": 0.9206156691643962, \"sources\": [[\"mic-a\", \"collector-mic-a-4k\"], [\"mic-b\", \"collector-mic-b-8k\"]]}, {\"started\": \"2026-12-08T00:00:25.968000+00:00\", \"ended\": \"2026-12-08T00:00:26.544000+00:00\", \"strongest_confidence\": 0.9069592261408714, \"sources\": [[\"mic-a\", \"collector-mic-a-4k\"]]}], \"fan_chime\": [{\"started\": \"2026-12-08T00:00:20.976000+00:00\", \"ended\": \"2026-12-08T00:00:21.424000+00:00\", \"strongest_confidence\": 0.8883035206539204, \"sources\": [[\"mic-a\", \"collector-mic-a-4k\"]]}]}"
+    },
+    {
+      "name": "overlap/incident_confidence_tol",
+      "ok": true,
+      "detail": "max_diff=0.000e+00"
+    },
+    {
+      "name": "overlap/incident_structure",
+      "ok": true,
+      "detail": "ref_labels={'bearing_alarm': 2, 'fan_chime': 1} arc_labels={'bearing_alarm': 2, 'fan_chime': 1}"
+    },
+    {
+      "name": "overlap/audits_emitted",
+      "ok": true,
+      "detail": "audits=[('mic-a', 'collector-mic-a-4k', 936, 0.025), ('mic-b', 'collector-mic-b-8k', 1874, 0.025)]"
+    },
+    {
+      "name": "overlap/job_payload_decision",
+      "ok": true,
+      "detail": "inspect"
+    },
+    {
+      "name": "overlap/job_payload_audits",
+      "ok": true,
+      "detail": "audit_frame_counts=[3, 3]"
+    },
+    {
+      "name": "duplicate_key/both_reject",
+      "ok": true,
+      "detail": "ref_raised=True arc_raised=True"
+    }
+  ],
+  "files": {
+    "weak_threshold_4k": {
+      "path": "/workspace/data/generated/control/weak_threshold_4k.wav",
+      "frame_count": 624,
+      "ref_floor": 0.025,
+      "arc_floor": 0.025,
+      "floor_diff": 0.0,
+      "label_mismatches": [],
+      "conf_max_diff": 2.220446049250313e-16,
+      "energy_max_diff": 0.0,
+      "ref_events": [
+        {
+          "label": "bearing_alarm",
+          "start": 8.016,
+          "end": 8.976,
+          "confidence": 0.9720216993613459
+        },
+        {
+          "label": "bearing_alarm",
+          "start": 13.968,
+          "end": 14.544,
+          "confidence": 0.9069592261408714
+        }
+      ],
+      "arc_events": [
+        {
+          "label": "bearing_alarm",
+          "start": 8.016,
+          "end": 8.976,
+          "confidence": 0.9720216993613459
+        },
+        {
+          "label": "bearing_alarm",
+          "start": 13.968,
+          "end": 14.544,
+          "confidence": 0.9069592261408714
+        }
+      ]
+    },
+    "same_prefix_quiet_tail_4k": {
+      "path": "/workspace/data/generated/control/same_prefix_quiet_tail_4k.wav",
+      "frame_count": 499,
+      "ref_floor": 0.025,
+      "arc_floor": 0.025,
+      "floor_diff": 0.0,
+      "label_mismatches": [],
+      "conf_max_diff": 1.9984014443252818e-15,
+      "energy_max_diff": 0.0,
+      "ref_events": [
+        {
+          "label": "bearing_alarm",
+          "start": 1.968,
+          "end": 2.544,
+          "confidence": 0.9121211607844678
+        }
+      ],
+      "arc_events": [
+        {
+          "label": "bearing_alarm",
+          "start": 1.968,
+          "end": 2.544,
+          "confidence": 0.9121211607844677
+        }
+      ]
+    },
+    "same_prefix_noisy_tail_4k": {
+      "path": "/workspace/data/generated/control/same_prefix_noisy_tail_4k.wav",
+      "frame_count": 499,
+      "ref_floor": 0.05417761700520658,
+      "arc_floor": 0.05417761700520658,
+      "floor_diff": 0.0,
+      "label_mismatches": [],
+      "conf_max_diff": 1.9984014443252818e-15,
+      "energy_max_diff": 0.0,
+      "ref_events": [
+        {
+          "label": "bearing_alarm",
+          "start": 1.968,
+          "end": 2.544,
+          "confidence": 0.9121211607844678
+        },
+        {
+          "label": "bearing_alarm",
+          "start": 6.0,
+          "end": 16.0,
+          "confidence": 0.6957252052876106
+        }
+      ],
+      "arc_events": [
+        {
+          "label": "bearing_alarm",
+          "start": 1.968,
+          "end": 2.544,
+          "confidence": 0.9121211607844677
+        },
+        {
+          "label": "bearing_alarm",
+          "start": 6.0,
+          "end": 16.0,
+          "confidence": 0.6957252052876106
+        }
+      ]
+    },
+    "bridge_gap_4k": {
+      "path": "/workspace/data/generated/control/bridge_gap_4k.wav",
+      "frame_count": 132,
+      "ref_floor": 0.025,
+      "arc_floor": 0.025,
+      "floor_diff": 0.0,
+      "label_mismatches": [],
+      "conf_max_diff": 4.440892098500626e-16,
+      "energy_max_diff": 0.0,
+      "ref_events": [
+        {
+          "label": "bearing_alarm",
+          "start": 1.008,
+          "end": 1.232,
+          "confidence": 0.8057982727915183
+        }
+      ],
+      "arc_events": [
+        {
+          "label": "bearing_alarm",
+          "start": 1.008,
+          "end": 1.232,
+          "confidence": 0.8057982727915184
+        }
+      ]
+    },
+    "collector_mic_a_4k": {
+      "path": "/workspace/data/generated/control/collector_mic_a_4k.wav",
+      "frame_count": 936,
+      "ref_floor": 0.025,
+      "arc_floor": 0.025,
+      "floor_diff": 0.0,
+      "label_mismatches": [],
+      "conf_max_diff": 2.220446049250313e-16,
+      "energy_max_diff": 0.0,
+      "ref_events": [
+        {
+          "label": "bearing_alarm",
+          "start": 14.96,
+          "end": 15.536,
+          "confidence": 0.9206156691643962
+        },
+        {
+          "label": "fan_chime",
+          "start": 20.976,
+          "end": 21.424,
+          "confidence": 0.8883035206539204
+        },
+        {
+          "label": "bearing_alarm",
+          "start": 25.968,
+          "end": 26.544,
+          "confidence": 0.9069592261408714
+        }
+      ],
+      "arc_events": [
+        {
+          "label": "bearing_alarm",
+          "start": 14.96,
+          "end": 15.536,
+          "confidence": 0.9206156691643962
+        },
+        {
+          "label": "fan_chime",
+          "start": 20.976,
+          "end": 21.424,
+          "confidence": 0.8883035206539204
+        },
+        {
+          "label": "bearing_alarm",
+          "start": 25.968,
+          "end": 26.544,
+          "confidence": 0.9069592261408714
+        }
+      ]
+    },
+    "collector_mic_b_8k": {
+      "path": "/workspace/data/generated/control/collector_mic_b_8k.wav",
+      "frame_count": 1874,
+      "ref_floor": 0.025,
+      "arc_floor": 0.025,
+      "floor_diff": 0.0,
+      "label_mismatches": [],
+      "conf_max_diff": 1.1102230246251565e-16,
+      "energy_max_diff": 2.609024107869118e-15,
+      "ref_events": [
+        {
+          "label": "bearing_alarm",
+          "start": 4.976,
+          "end": 5.52,
+          "confidence": 0.7170892363667996
+        },
+        {
+          "label": "fan_chime",
+          "start": 17.008,
+          "end": 17.392,
+          "confidence": 0.16786436943967126
+        }
+      ],
+      "arc_events": [
+        {
+          "label": "bearing_alarm",
+          "start": 4.976,
+          "end": 5.52,
+          "confidence": 0.7170892363667996
+        },
+        {
+          "label": "fan_chime",
+          "start": 17.008,
+          "end": 17.392,
+          "confidence": 0.16786436943967126
+        }
+      ]
+    },
+    "tail1_4k": {
+      "path": "/workspace/data/generated/control/tail1_4k.wav",
+      "frame_count": 78,
+      "ref_floor": 0.025,
+      "arc_floor": 0.025,
+      "floor_diff": 0.0,
+      "label_mismatches": [],
+      "conf_max_diff": 0.0,
+      "energy_max_diff": 0.0,
+      "ref_events": [
+        {
+          "label": "bearing_alarm",
+          "start": 1.008,
+          "end": 1.552,
+          "confidence": 0.9483481453285845
+        }
+      ],
+      "arc_events": [
+        {
+          "label": "bearing_alarm",
+          "start": 1.008,
+          "end": 1.552,
+          "confidence": 0.9483481453285845
+        }
+      ]
+    },
+    "tail37_4k": {
+      "path": "/workspace/data/generated/control/tail37_4k.wav",
+      "frame_count": 78,
+      "ref_floor": 0.025,
+      "arc_floor": 0.025,
+      "floor_diff": 0.0,
+      "label_mismatches": [],
+      "conf_max_diff": 0.0,
+      "energy_max_diff": 0.0,
+      "ref_events": [
+        {
+          "label": "bearing_alarm",
+          "start": 1.008,
+          "end": 1.552,
+          "confidence": 0.9483481453285845
+        }
+      ],
+      "arc_events": [
+        {
+          "label": "bearing_alarm",
+          "start": 1.008,
+          "end": 1.552,
+          "confidence": 0.9483481453285845
+        }
+      ]
+    },
+    "tail127_4k": {
+      "path": "/workspace/data/generated/control/tail127_4k.wav",
+      "frame_count": 79,
+      "ref_floor": 0.025,
+      "arc_floor": 0.025,
+      "floor_diff": 0.0,
+      "label_mismatches": [],
+      "conf_max_diff": 0.0,
+      "energy_max_diff": 0.0,
+      "ref_events": [
+        {
+          "label": "bearing_alarm",
+          "start": 1.008,
+          "end": 1.552,
+          "confidence": 0.9483481453285845
+        }
+      ],
+      "arc_events": [
+        {
+          "label": "bearing_alarm",
+          "start": 1.008,
+          "end": 1.552,
+          "confidence": 0.9483481453285845
+        }
+      ]
+    },
+    "tiny_4k": {
+      "path": "/workspace/data/generated/control/tiny_4k.wav",
+      "frame_count": 0,
+      "ref_floor": 0.025,
+      "arc_floor": 0.025,
+      "floor_diff": 0.0,
+      "label_mismatches": [],
+      "conf_max_diff": 0.0,
+      "energy_max_diff": 0.0,
+      "ref_events": [],
+      "arc_events": []
+    }
+  },
+  "overlap": {
+    "ref": {
+      "bearing_alarm": [
+        {
+          "started": "2026-12-08T00:00:14.960000+00:00",
+          "ended": "2026-12-08T00:00:15.536000+00:00",
+          "strongest_confidence": 0.9206156691643962,
+          "sources": [
+            [
+              "mic-a",
+              "collector-mic-a-4k"
+            ],
+            [
+              "mic-b",
+              "collector-mic-b-8k"
+            ]
+          ]
+        },
+        {
+          "started": "2026-12-08T00:00:25.968000+00:00",
+          "ended": "2026-12-08T00:00:26.544000+00:00",
+          "strongest_confidence": 0.9069592261408714,
+          "sources": [
+            [
+              "mic-a",
+              "collector-mic-a-4k"
+            ]
+          ]
+        }
+      ],
+      "fan_chime": [
+        {
+          "started": "2026-12-08T00:00:20.976000+00:00",
+          "ended": "2026-12-08T00:00:21.424000+00:00",
+          "strongest_confidence": 0.8883035206539204,
+          "sources": [
+            [
+              "mic-a",
+              "collector-mic-a-4k"
+            ]
+          ]
+        }
+      ]
+    },
+    "arc": {
+      "bearing_alarm": [
+        {
+          "started": "2026-12-08T00:00:14.960000+00:00",
+          "ended": "2026-12-08T00:00:15.536000+00:00",
+          "strongest_confidence": 0.9206156691643962,
+          "sources": [
+            [
+              "mic-a",
+              "collector-mic-a-4k"
+            ],
+            [
+              "mic-b",
+              "collector-mic-b-8k"
+            ]
+          ]
+        },
+        {
+          "started": "2026-12-08T00:00:25.968000+00:00",
+          "ended": "2026-12-08T00:00:26.544000+00:00",
+          "strongest_confidence": 0.9069592261408714,
+          "sources": [
+            [
+              "mic-a",
+              "collector-mic-a-4k"
+            ]
+          ]
+        }
+      ],
+      "fan_chime": [
+        {
+          "started": "2026-12-08T00:00:20.976000+00:00",
+          "ended": "2026-12-08T00:00:21.424000+00:00",
+          "strongest_confidence": 0.8883035206539204,
+          "sources": [
+            [
+              "mic-a",
+              "collector-mic-a-4k"
+            ]
+          ]
+        }
+      ]
+    },
+    "decision_ref": "inspect",
+    "decision_arc": "inspect",
+    "coverage_ref": 1.0,
+    "coverage_arc": 1.0
+  }
+}

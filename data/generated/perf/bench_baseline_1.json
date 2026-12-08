@@ -1,0 +1,115 @@
+{
+  "asset_id": "fan-C7",
+  "decision": "inspect",
+  "observed_seconds": 14400.0,
+  "coverage": 1.0,
+  "incidents": {
+    "bearing_alarm": [
+      {
+        "started": "2026-12-08T00:09:59.984000+00:00",
+        "ended": "2026-12-08T00:10:00.528000+00:00",
+        "strongest_confidence": 0.9483481453285845,
+        "sources": [
+          [
+            "collector-long",
+            "shift-4h-4k"
+          ]
+        ]
+      },
+      {
+        "started": "2026-12-08T00:59:59.984000+00:00",
+        "ended": "2026-12-08T01:00:00.528000+00:00",
+        "strongest_confidence": 0.948346711499557,
+        "sources": [
+          [
+            "collector-long",
+            "shift-4h-4k"
+          ]
+        ]
+      },
+      {
+        "started": "2026-12-08T01:59:59.984000+00:00",
+        "ended": "2026-12-08T02:00:00.720000+00:00",
+        "strongest_confidence": 0.948346711499557,
+        "sources": [
+          [
+            "collector-long",
+            "shift-4h-4k"
+          ],
+          [
+            "collector-short",
+            "overlap-1m-8k"
+          ]
+        ]
+      },
+      {
+        "started": "2026-12-08T02:59:59.984000+00:00",
+        "ended": "2026-12-08T03:00:00.528000+00:00",
+        "strongest_confidence": 0.948346711499557,
+        "sources": [
+          [
+            "collector-long",
+            "shift-4h-4k"
+          ]
+        ]
+      },
+      {
+        "started": "2026-12-08T03:39:59.984000+00:00",
+        "ended": "2026-12-08T03:40:00.528000+00:00",
+        "strongest_confidence": 0.9483481453285845,
+        "sources": [
+          [
+            "collector-long",
+            "shift-4h-4k"
+          ]
+        ]
+      }
+    ],
+    "fan_chime": [
+      {
+        "started": "2026-12-08T00:29:59.984000+00:00",
+        "ended": "2026-12-08T00:30:00.496000+00:00",
+        "strongest_confidence": 0.886617217383195,
+        "sources": [
+          [
+            "collector-long",
+            "shift-4h-4k"
+          ]
+        ]
+      },
+      {
+        "started": "2026-12-08T01:29:59.984000+00:00",
+        "ended": "2026-12-08T01:30:00.496000+00:00",
+        "strongest_confidence": 0.886617217383195,
+        "sources": [
+          [
+            "collector-long",
+            "shift-4h-4k"
+          ]
+        ]
+      },
+      {
+        "started": "2026-12-08T02:29:59.984000+00:00",
+        "ended": "2026-12-08T02:30:00.496000+00:00",
+        "strongest_confidence": 0.886617217383195,
+        "sources": [
+          [
+            "collector-long",
+            "shift-4h-4k"
+          ]
+        ]
+      },
+      {
+        "started": "2026-12-08T03:29:59.984000+00:00",
+        "ended": "2026-12-08T03:30:00.496000+00:00",
+        "strongest_confidence": 0.886617217383195,
+        "sources": [
+          [
+            "collector-long",
+            "shift-4h-4k"
+          ]
+        ]
+      }
+    ]
+  }
+}

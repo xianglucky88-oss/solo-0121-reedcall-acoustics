@@ -1,0 +1,11 @@
+{
+  "found": true,
+  "burst_len": 192,
+  "gap_samples": 320,
+  "amplitude": 0.35,
+  "gap_frame_span": [
+    34,
+    35
+  ],
+  "frame_count": 132
+}

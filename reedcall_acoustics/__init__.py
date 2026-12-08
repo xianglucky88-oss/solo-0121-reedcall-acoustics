@@ -9,3 +9,14 @@ from .detection import detect
 from .events import Event
 from .evaluation import evaluate
 from .inspection import AlarmRule, Recording, inspect_asset
+from .archive import (
+    ArchiveRecording,
+    ArchiveAudit,
+    FrameAudit,
+    WavArchive,
+    audit_wav,
+    detect_archive,
+    inspect_archive,
+    run_archive_job,
+)
+from .model_store import load_model, save_model_json

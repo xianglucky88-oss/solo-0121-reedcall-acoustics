@@ -1,0 +1,55 @@
+{
+  "asset_id": "fan-C7",
+  "window": [
+    "2026-12-08T00:00:00+00:00",
+    "2026-12-08T00:00:30+00:00"
+  ],
+  "coverage_floor": 0.8,
+  "rules": [
+    {
+      "label": "bearing_alarm",
+      "confidence_floor": 0.2,
+      "repetitions": 2,
+      "dead_time_seconds": 0.1
+    },
+    {
+      "label": "fan_chime",
+      "confidence_floor": 0.2,
+      "repetitions": 2,
+      "dead_time_seconds": 0.1
+    }
+  ],
+  "recordings": [
+    {
+      "recorder": "mic-a",
+      "file_id": "collector-mic-a-4k",
+      "asset_id": "fan-C7",
+      "captured_at": "2026-12-08T00:00:00+00:00",
+      "path": "/workspace/data/generated/control/collector_mic_a_4k.wav",
+      "frame_checks": [
+        0,
+        300,
+        600
+      ]
+    },
+    {
+      "recorder": "mic-b",
+      "file_id": "collector-mic-b-8k",
+      "asset_id": "fan-C7",
+      "captured_at": "2026-12-08T00:00:10+00:00",
+      "path": "/workspace/data/generated/control/collector_mic_b_8k.wav",
+      "frame_checks": [
+        0,
+        100,
+        400
+      ]
+    },
+    {
+      "recorder": "mic-x",
+      "file_id": "other-asset",
+      "asset_id": "fan-C9",
+      "captured_at": "2026-12-08T00:00:00+00:00",
+      "path": "/workspace/data/generated/control/collector_mic_a_4k.wav"
+    }
+  ]
+}

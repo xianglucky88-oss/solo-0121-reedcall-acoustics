@@ -1,0 +1,31 @@
+{
+  "asset_id": "fan-C7",
+  "window": [
+    "2026-12-08T00:00:00+00:00",
+    "2026-12-08T00:00:30+00:00"
+  ],
+  "rules": [
+    {
+      "label": "bearing_alarm",
+      "confidence_floor": 0.2,
+      "repetitions": 2,
+      "dead_time_seconds": 0.1
+    }
+  ],
+  "recordings": [
+    {
+      "recorder": "mic-a",
+      "file_id": "same-key",
+      "asset_id": "fan-C7",
+      "captured_at": "2026-12-08T00:00:00+00:00",
+      "path": "/workspace/data/generated/control/collector_mic_a_4k.wav"
+    },
+    {
+      "recorder": "mic-a",
+      "file_id": "same-key",
+      "asset_id": "fan-C7",
+      "captured_at": "2026-12-08T00:00:00+00:00",
+      "path": "/workspace/data/generated/control/duplicate_key_other_content.wav"
+    }
+  ]
+}

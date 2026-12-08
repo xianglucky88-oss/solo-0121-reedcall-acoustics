@@ -1,0 +1,51 @@
+{
+  "asset_id": "fan-C7",
+  "window": [
+    "2026-12-08T00:00:00+00:00",
+    "2026-12-08T04:00:00+00:00"
+  ],
+  "coverage_floor": 0.8,
+  "gap_frames": 1,
+  "min_frames": 2,
+  "rules": [
+    {
+      "label": "bearing_alarm",
+      "confidence_floor": 0.2,
+      "repetitions": 2,
+      "dead_time_seconds": 1.0
+    },
+    {
+      "label": "fan_chime",
+      "confidence_floor": 0.2,
+      "repetitions": 2,
+      "dead_time_seconds": 1.0
+    }
+  ],
+  "recordings": [
+    {
+      "recorder": "collector-long",
+      "file_id": "shift-4h-4k",
+      "asset_id": "fan-C7",
+      "captured_at": "2026-12-08T00:00:00+00:00",
+      "path": "/workspace/data/generated/perf/long_4khz_4h_mono_s16.wav",
+      "frame_checks": [
+        0,
+        1000,
+        224999,
+        449998
+      ]
+    },
+    {
+      "recorder": "collector-short",
+      "file_id": "overlap-1m-8k",
+      "asset_id": "fan-C7",
+      "captured_at": "2026-12-08T02:00:00+00:00",
+      "path": "/workspace/data/generated/perf/overlap_1min_8khz_mono_s16.wav",
+      "frame_checks": [
+        0,
+        900,
+        1873
+      ]
+    }
+  ]
+}

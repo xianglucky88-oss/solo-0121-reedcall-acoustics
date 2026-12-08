@@ -1,0 +1,35 @@
+{
+  "data_dir": "/workspace/data/generated",
+  "model": "/workspace/data/generated/frozen_model.json",
+  "files": {
+    "threshold": "/workspace/data/generated/control/weak_threshold_4k.wav",
+    "prefix_a": "/workspace/data/generated/control/same_prefix_quiet_tail_4k.wav",
+    "prefix_b": "/workspace/data/generated/control/same_prefix_noisy_tail_4k.wav",
+    "tails": [
+      "/workspace/data/generated/control/tail1_4k.wav",
+      "/workspace/data/generated/control/tail37_4k.wav",
+      "/workspace/data/generated/control/tail127_4k.wav",
+      "/workspace/data/generated/control/tiny_4k.wav"
+    ],
+    "collector_a": "/workspace/data/generated/control/collector_mic_a_4k.wav",
+    "collector_b": "/workspace/data/generated/control/collector_mic_b_8k.wav",
+    "dup_other": "/workspace/data/generated/control/duplicate_key_other_content.wav",
+    "bridge": "/workspace/data/generated/control/bridge_gap_4k.wav",
+    "bridge_meta": {
+      "found": true,
+      "burst_len": 192,
+      "gap_samples": 320,
+      "amplitude": 0.35,
+      "gap_frame_span": [
+        34,
+        35
+      ],
+      "frame_count": 132
+    },
+    "perf_long": "/workspace/data/generated/perf/long_4khz_4h_mono_s16.wav",
+    "perf_short": "/workspace/data/generated/perf/overlap_1min_8khz_mono_s16.wav",
+    "perf_job": "/workspace/data/generated/perf/perf_job.json",
+    "overlap_job": "/workspace/data/generated/control/overlap_job.json",
+    "dup_job": "/workspace/data/generated/control/duplicate_key_job.json"
+  }
+}
