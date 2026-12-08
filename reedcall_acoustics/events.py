@@ -12,6 +12,8 @@ class Event:
     start: float
     end: float
     confidence: float = 1.0
+    recording: object = None
+    id: object = None
 
     def __post_init__(self):
         if not self.label or not all(isfinite(n) for n in (self.start, self.end, self.confidence)):

@@ -32,6 +32,14 @@
 - 成功时输出交并比配对和事件级 P/R/F1。
 - 边界或失败表现为空匹配返回零指标；异常重叠门限引发 ValueError。
 
+### 人工审听区间评估
+
+`python3 -m examples.demo review`
+
+- 流程为 接收每段录音已审听的半开区间 → 剔除完全位于空档的事件 → 按录音和类别求全局最优一对一配对 → 逐类汇总并输出可核对编号与原时间。
+- 成功时四分之一门限样例（标注 0–10、8–18，预测 1–13、0–5）得到两条命中且无漏报。
+- 边界或失败表现为非法审听区间或门限引发 ValueError；空匹配返回零指标。
+
 ### 冷凝风机巡检工单判定
 
 `python3 -m examples.demo inspection`
@@ -70,10 +78,11 @@
 | `reedcall_acoustics/boundaries.py` | 将帧中心位置映射为半开声音事件区间 |
 | `reedcall_acoustics/events.py` | 按持续时间与帧置信度汇总具备时基的声事件 |
 | `reedcall_acoustics/detection.py` | 贯通帧推断、安静桥接和事件输出 |
-| `reedcall_acoustics/iou.py` | 用半开时间区间计算事件交并比 |
-| `reedcall_acoustics/matching.py` | 按类别和时间重叠做确定性一对一事件匹配 |
+| `reedcall_acoustics/iou.py` | 用半开时间区间计算事件交并比，并合并审听区间、计算仅按已审听时长的重叠分数 |
+| `reedcall_acoustics/matching.py` | 按录音、类别和审听覆盖做确定性一对一事件匹配：配对数最多→整组重叠质量最高→稳定编号字典序 |
 | `reedcall_acoustics/metrics.py` | 按命中和缺失的数量汇总事件检测质量 |
-| `reedcall_acoustics/evaluation.py` | 输出逐类评估、总体指标、已配对索引和平均交并比 |
+| `reedcall_acoustics/evaluation.py` | 输出逐类评估、总体指标、已配对索引和平均交并比；`evaluate_reviewed` 返回带稳定编号、录音和原时间的入选配对 |
+| `reedcall_acoustics/review.py` | 人工审听区间评估的便捷入口，汇总审听几何、最优配对与可核对结果 |
 | `reedcall_acoustics/inspection.py` | 按绝对时基合并多采集器告警和录音覆盖，并判定检修或补录 |
 
 用户可通过 `__init__.py` 导出的入口直接组合上述模块。示例数据及调用方式位于 `examples/demo.py`。验证覆盖离线示例的计算结果、边界和拒绝行为。自动化测试套件延后维护。

@@ -5,7 +5,7 @@ import sys
 import wave
 from dataclasses import asdict
 from math import sin, tau
-from reedcall_acoustics import AnnotatedClip, Event, Signal, detect, evaluate, label_frames, read_wave, train
+from reedcall_acoustics import AnnotatedClip, Event, Signal, detect, evaluate, evaluate_reviewed, label_frames, read_wave, train
 
 RATE = 4000
 from datetime import datetime, timedelta, timezone
@@ -53,9 +53,59 @@ def inspection_demo():
     return payload
 
 
+def review_demo():
+    # 规格中的四分之一门限样例：贪心先选最高重叠会只配成一条，
+    # 全局最优（配对数优先）得到两条命中且无漏报。
+    canonical_pred = [
+        Event('condenser_fan', 1, 13, recording='clip-001', id='P1'),
+        Event('condenser_fan', 0, 5, recording='clip-001', id='P2'),
+    ]
+    canonical_ref = [
+        Event('condenser_fan', 0, 10, recording='clip-001', id='A1'),
+        Event('condenser_fan', 8, 18, recording='clip-001', id='A2'),
+    ]
+    canonical = evaluate_reviewed(
+        canonical_pred, canonical_ref, {'clip-001': [(0.0, 18.0)]}, threshold=0.25)
+
+    # 事件跨越审听空档时仍保留一个身份，重叠只按已审听时长计算。
+    spanning = evaluate_reviewed(
+        [Event('condenser_fan', 0, 10, recording='clip-002', id='P3')],
+        [Event('condenser_fan', 0, 10, recording='clip-002', id='A3')],
+        {'clip-002': [(0.0, 4.0), (6.0, 10.0)]}, threshold=0.25)
+
+    # 完全未审听的新录音不改变既有分数。
+    untouched = evaluate_reviewed(
+        canonical_pred + [Event('condenser_fan', 0, 10, recording='clip-003', id='P4')],
+        canonical_ref + [Event('condenser_fan', 0, 10, recording='clip-003', id='A4')],
+        {'clip-001': [(0.0, 18.0)], 'clip-003': ()}, threshold=0.25)
+
+    return {
+        'canonical_threshold_quarter': {
+            'threshold': canonical['threshold'],
+            'overall': canonical['overall'],
+            'by_label': canonical['by_label'],
+            'mean_iou': canonical['mean_iou'],
+            'pairs': canonical['pair_dicts'],
+        },
+        'spanning_review_gap': {
+            'overall': spanning['overall'],
+            'mean_iou': spanning['mean_iou'],
+            'pairs': spanning['pair_dicts'],
+        },
+        'adding_unreviewed_recording': {
+            'overall': untouched['overall'],
+            'pairs': untouched['pair_dicts'],
+            'excluded_predictions': list(untouched['excluded_predictions']),
+            'excluded_references': list(untouched['excluded_references']),
+        },
+    }
+
+
 def run(case):
     if case == 'inspection':
         return inspection_demo()
+    if case in ('review', 'reviewed', 'audit', 'audition', 'review-evaluate', 'review_evaluate'):
+        return review_demo()
     model, signal = case_data()
     if case == 'reject':
         values = (0.0,) * 1024 + chirp(750, 0.33) + (0.0,) * 1024
