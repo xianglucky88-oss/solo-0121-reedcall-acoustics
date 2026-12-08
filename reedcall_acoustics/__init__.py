@@ -1,5 +1,6 @@
 """芦鸣识别领域库。"""
 
+from .calibration import Calibration
 from .signal import Signal
 from .wave_input import read_wave
 from .training_set import AnnotatedClip

@@ -39,12 +39,16 @@
 - 工作流依次执行读取带采集时间的录音切片 → 投影声事件到巡检窗口 → 合并时间覆盖及重复告警，判定检修、监控或补录。
 - 同一次告警保留多来源证据，重复出现达到门槛后触发检修。
 - 短于分析窗的切片不贡献覆盖，重复文件键对应不同录音时拒绝。
+- 录音可附带设备线性增益、零位校正和不可用采样区间；告警与覆盖统一
+  使用校准后的物理响度；不可用时段从有效覆盖中扣除，并继续按实测
+  覆盖决定是否补录。没有校准信息的旧录音按原物理口径处理。
 
 ## 职责与接口
 
 | 模块 | 职责 |
 |---|---|
-| `reedcall_acoustics/signal.py` | 验证单声道离散信号及采样时基 |
+| `reedcall_acoustics/signal.py` | 验证单声道离散信号及采样时基，可携带校准 |
+| `reedcall_acoustics/calibration.py` | 还原线性增益、零位校正和不可用采样区间 |
 | `reedcall_acoustics/pcm.py` | 将有符号 16 位 PCM 解码并聚合多声道 |
 | `reedcall_acoustics/wave_input.py` | 读取 WAV 容器并验证帧数与编码 |
 | `reedcall_acoustics/framing.py` | 以固定窗和步长将音频切成保留位置的分析帧 |
@@ -74,6 +78,6 @@
 | `reedcall_acoustics/matching.py` | 按类别和时间重叠做确定性一对一事件匹配 |
 | `reedcall_acoustics/metrics.py` | 按命中和缺失的数量汇总事件检测质量 |
 | `reedcall_acoustics/evaluation.py` | 输出逐类评估、总体指标、已配对索引和平均交并比 |
-| `reedcall_acoustics/inspection.py` | 按绝对时基合并多采集器告警和录音覆盖，并判定检修或补录 |
+| `reedcall_acoustics/inspection.py` | 按绝对时基合并校准后的多采集器告警和录音覆盖，并判定检修或补录 |
 
 用户可通过 `__init__.py` 导出的入口直接组合上述模块。示例数据及调用方式位于 `examples/demo.py`。验证覆盖离线示例的计算结果、边界和拒绝行为。自动化测试套件延后维护。

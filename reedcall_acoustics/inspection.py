@@ -1,10 +1,16 @@
-"""Combine field recordings into an equipment inspection decision."""
+"""按绝对时基合并多采集器告警和录音覆盖，并判定检修或补录。
+
+告警与覆盖都使用统一的物理响度口径：录音先按设备校准去除零位并按
+线性增益缩放，再进入特征与底噪估计；明确不可用的采样时段即使看似
+安静，也不贡献覆盖、不桥接告警，并从有效覆盖中扣除。
+"""
 
 from collections import defaultdict
 from dataclasses import dataclass
 from datetime import datetime, timedelta, timezone
 from math import isfinite
 
+from .calibration import Calibration, merge
 from .detection import detect
 from .signal import Signal
 
@@ -22,11 +28,20 @@ class Recording:
     asset_id: str
     captured_at: datetime
     signal: Signal
+    calibration: object = None
 
     def __post_init__(self):
         if any(not value.strip() for value in (self.recorder, self.file_id, self.asset_id)):
             raise ValueError('录音需要采集器编号、文件编号和资产编号')
         _utc(self.captured_at)
+        if self.calibration is not None:
+            merge(self.calibration, self.signal.calibration)
+
+    def prepared(self):
+        """把录音自带的校准附加到信号上，保持原始采样索引。"""
+        if self.calibration is None:
+            return self.signal
+        return self.signal.with_calibration(self.calibration)
 
 
 @dataclass(frozen=True)
@@ -86,10 +101,13 @@ def _coalesce(candidates, dead_time):
     return tuple(incidents)
 
 
-def inspect_asset(asset_id, model, recordings, *, window, rules, coverage_floor=0.8):
+def inspect_asset(asset_id, model, recordings, *, window, rules, coverage_floor=0.8,
+                  default_calibration=None):
     start, stop = map(_utc, window)
     if stop <= start or not asset_id.strip() or not 0 < coverage_floor <= 1:
         raise ValueError('巡检资产、窗口或覆盖率无效')
+    if default_calibration is not None and not isinstance(default_calibration, Calibration):
+        raise TypeError('默认巡检校准须为 Calibration')
     rules_by_label = {}
     trained_labels = {prototype.label for prototype in model.prototypes}
     for rule in rules:
@@ -113,20 +131,29 @@ def inspect_asset(asset_id, model, recordings, *, window, rules, coverage_floor=
                 raise ValueError('同一录音标识对应多个时间或内容')
             continue
         seen_recordings[key] = recording
+        signal = recording.prepared()
+        if default_calibration is not None and signal.calibration is None:
+            signal = signal.with_calibration(default_calibration)
         offset = _utc(recording.captured_at)
-        covered_samples = model.grid.covered_samples(recording.signal)
-        end = offset + timedelta(seconds=covered_samples / recording.signal.rate)
-        if covered_samples == 0 or end <= start or offset >= stop:
+        spans = model.grid.coverage_spans(signal)
+        if not spans:
             continue
-        coverage_ranges.append((max(start, offset), min(stop, end)))
-        for event in detect(recording.signal, model):
-            rule = rules_by_label.get(event.label)
-            if rule is None or event.confidence < rule.confidence_floor:
+        for first, last in spans:
+            span_start = offset + timedelta(seconds=first / signal.rate)
+            span_stop = offset + timedelta(seconds=last / signal.rate)
+            if span_stop <= start or span_start >= stop:
                 continue
-            onset = max(start, offset + timedelta(seconds=event.start))
-            cutoff = min(stop, offset + timedelta(seconds=event.end))
-            if onset < cutoff:
-                candidates[event.label].append((onset, cutoff, event.confidence, key))
+            coverage_ranges.append((max(start, span_start), min(stop, span_stop)))
+            for event in detect(signal, model, start=first, stop=last):
+                rule = rules_by_label.get(event.label)
+                if rule is None or event.confidence < rule.confidence_floor:
+                    continue
+                event_start = offset + timedelta(seconds=event.start)
+                event_stop = offset + timedelta(seconds=event.end)
+                onset = max(start, event_start)
+                cutoff = min(stop, event_stop)
+                if onset < cutoff:
+                    candidates[event.label].append((onset, cutoff, event.confidence, key))
 
     observed = _merge_coverage(coverage_ranges)
     coverage = observed / (stop - start).total_seconds()

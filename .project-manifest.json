@@ -4,7 +4,12 @@
     {
       "id": "signal",
       "path": "reedcall_acoustics/signal.py",
-      "responsibility": "验证单声道离散信号及采样时基"
+      "responsibility": "验证单声道离散信号及采样时基，并可携带设备校准"
+    },
+    {
+      "id": "calibration",
+      "path": "reedcall_acoustics/calibration.py",
+      "responsibility": "把线性增益、零位校正和不可用采样区间还原为统一物理采样"
     },
     {
       "id": "pcm",
@@ -154,7 +159,7 @@
     {
       "id": "inspection",
       "path": "reedcall_acoustics/inspection.py",
-      "responsibility": "按绝对时基合并多采集器告警和录音覆盖，并判定检修或补录"
+      "responsibility": "按绝对时基合并多采集器告警与校准后的录音覆盖，并判定检修或补录"
     }
   ],
   "workflows": [
