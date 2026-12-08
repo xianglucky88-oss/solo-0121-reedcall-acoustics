@@ -1,0 +1,876 @@
+{
+  "schema": "multi-room-acceptance-report/1",
+  "dataset": "condenser-fan-multiroom-release",
+  "status": "released",
+  "block_reason": null,
+  "block_reasons": [],
+  "rooms": [
+    "H1",
+    "H2"
+  ],
+  "requirements": {
+    "H1": {
+      "max_far": 0.25,
+      "min_hit": 0.8,
+      "max_far_exact": "1/4",
+      "min_hit_exact": "4/5"
+    },
+    "H2": {
+      "max_far": 0.25,
+      "min_hit": 0.8,
+      "max_far_exact": "1/4",
+      "min_hit_exact": "4/5"
+    }
+  },
+  "training": {
+    "training_recording_count": 8,
+    "training_rooms": [
+      "T1",
+      "T2"
+    ],
+    "rooms_by_label": {
+      "bearing_alarm": [
+        "T1",
+        "T2"
+      ],
+      "fan_chime": [
+        "T1",
+        "T2"
+      ]
+    },
+    "recording_counts_by_label_room": {
+      "bearing_alarm@T1": 2,
+      "bearing_alarm@T2": 2,
+      "fan_chime@T1": 2,
+      "fan_chime@T2": 2
+    },
+    "holdout_recording_count": 24,
+    "holdout_rooms": [
+      "H1",
+      "H2"
+    ]
+  },
+  "candidate_results": [
+    {
+      "distance_limit": 0.26,
+      "margin": 0.0,
+      "feasible": true,
+      "min_room_hit_rate": 1.0,
+      "min_room_hit_rate_exact": "1",
+      "mean_room_false_alarm_rate": 0.125,
+      "mean_room_false_alarm_rate_exact": "1/8",
+      "rooms": {
+        "H1": {
+          "normal_recordings": 6,
+          "anomaly_recordings": 6,
+          "total_recordings": 12,
+          "hits": 6,
+          "false_alarms": 3,
+          "hit_rate": 1.0,
+          "hit_rate_exact": "6/6",
+          "false_alarm_rate": 0.25,
+          "false_alarm_rate_exact": "3/12",
+          "min_hit_floor": 0.8,
+          "max_far_cap": 0.25,
+          "hit_requirement_met": true,
+          "far_requirement_met": true
+        },
+        "H2": {
+          "normal_recordings": 6,
+          "anomaly_recordings": 6,
+          "total_recordings": 12,
+          "hits": 6,
+          "false_alarms": 0,
+          "hit_rate": 1.0,
+          "hit_rate_exact": "6/6",
+          "false_alarm_rate": 0.0,
+          "false_alarm_rate_exact": "0/12",
+          "min_hit_floor": 0.8,
+          "max_far_cap": 0.25,
+          "hit_requirement_met": true,
+          "far_requirement_met": true
+        }
+      }
+    },
+    {
+      "distance_limit": 0.22,
+      "margin": 0.01,
+      "feasible": true,
+      "min_room_hit_rate": 1.0,
+      "min_room_hit_rate_exact": "1",
+      "mean_room_false_alarm_rate": 0.08333333333333333,
+      "mean_room_false_alarm_rate_exact": "1/12",
+      "rooms": {
+        "H1": {
+          "normal_recordings": 6,
+          "anomaly_recordings": 6,
+          "total_recordings": 12,
+          "hits": 6,
+          "false_alarms": 2,
+          "hit_rate": 1.0,
+          "hit_rate_exact": "6/6",
+          "false_alarm_rate": 0.16666666666666666,
+          "false_alarm_rate_exact": "2/12",
+          "min_hit_floor": 0.8,
+          "max_far_cap": 0.25,
+          "hit_requirement_met": true,
+          "far_requirement_met": true
+        },
+        "H2": {
+          "normal_recordings": 6,
+          "anomaly_recordings": 6,
+          "total_recordings": 12,
+          "hits": 6,
+          "false_alarms": 0,
+          "hit_rate": 1.0,
+          "hit_rate_exact": "6/6",
+          "false_alarm_rate": 0.0,
+          "false_alarm_rate_exact": "0/12",
+          "min_hit_floor": 0.8,
+          "max_far_cap": 0.25,
+          "hit_requirement_met": true,
+          "far_requirement_met": true
+        }
+      }
+    },
+    {
+      "distance_limit": 0.18,
+      "margin": 0.01,
+      "feasible": true,
+      "min_room_hit_rate": 1.0,
+      "min_room_hit_rate_exact": "1",
+      "mean_room_false_alarm_rate": 0.08333333333333333,
+      "mean_room_false_alarm_rate_exact": "1/12",
+      "rooms": {
+        "H1": {
+          "normal_recordings": 6,
+          "anomaly_recordings": 6,
+          "total_recordings": 12,
+          "hits": 6,
+          "false_alarms": 2,
+          "hit_rate": 1.0,
+          "hit_rate_exact": "6/6",
+          "false_alarm_rate": 0.16666666666666666,
+          "false_alarm_rate_exact": "2/12",
+          "min_hit_floor": 0.8,
+          "max_far_cap": 0.25,
+          "hit_requirement_met": true,
+          "far_requirement_met": true
+        },
+        "H2": {
+          "normal_recordings": 6,
+          "anomaly_recordings": 6,
+          "total_recordings": 12,
+          "hits": 6,
+          "false_alarms": 0,
+          "hit_rate": 1.0,
+          "hit_rate_exact": "6/6",
+          "false_alarm_rate": 0.0,
+          "false_alarm_rate_exact": "0/12",
+          "min_hit_floor": 0.8,
+          "max_far_cap": 0.25,
+          "hit_requirement_met": true,
+          "far_requirement_met": true
+        }
+      }
+    },
+    {
+      "distance_limit": 0.16,
+      "margin": 0.02,
+      "feasible": true,
+      "min_room_hit_rate": 1.0,
+      "min_room_hit_rate_exact": "1",
+      "mean_room_false_alarm_rate": 0.08333333333333333,
+      "mean_room_false_alarm_rate_exact": "1/12",
+      "rooms": {
+        "H1": {
+          "normal_recordings": 6,
+          "anomaly_recordings": 6,
+          "total_recordings": 12,
+          "hits": 6,
+          "false_alarms": 2,
+          "hit_rate": 1.0,
+          "hit_rate_exact": "6/6",
+          "false_alarm_rate": 0.16666666666666666,
+          "false_alarm_rate_exact": "2/12",
+          "min_hit_floor": 0.8,
+          "max_far_cap": 0.25,
+          "hit_requirement_met": true,
+          "far_requirement_met": true
+        },
+        "H2": {
+          "normal_recordings": 6,
+          "anomaly_recordings": 6,
+          "total_recordings": 12,
+          "hits": 6,
+          "false_alarms": 0,
+          "hit_rate": 1.0,
+          "hit_rate_exact": "6/6",
+          "false_alarm_rate": 0.0,
+          "false_alarm_rate_exact": "0/12",
+          "min_hit_floor": 0.8,
+          "max_far_cap": 0.25,
+          "hit_requirement_met": true,
+          "far_requirement_met": true
+        }
+      }
+    },
+    {
+      "distance_limit": 0.15,
+      "margin": 0.02,
+      "feasible": true,
+      "min_room_hit_rate": 1.0,
+      "min_room_hit_rate_exact": "1",
+      "mean_room_false_alarm_rate": 0.041666666666666664,
+      "mean_room_false_alarm_rate_exact": "1/24",
+      "rooms": {
+        "H1": {
+          "normal_recordings": 6,
+          "anomaly_recordings": 6,
+          "total_recordings": 12,
+          "hits": 6,
+          "false_alarms": 1,
+          "hit_rate": 1.0,
+          "hit_rate_exact": "6/6",
+          "false_alarm_rate": 0.08333333333333333,
+          "false_alarm_rate_exact": "1/12",
+          "min_hit_floor": 0.8,
+          "max_far_cap": 0.25,
+          "hit_requirement_met": true,
+          "far_requirement_met": true
+        },
+        "H2": {
+          "normal_recordings": 6,
+          "anomaly_recordings": 6,
+          "total_recordings": 12,
+          "hits": 6,
+          "false_alarms": 0,
+          "hit_rate": 1.0,
+          "hit_rate_exact": "6/6",
+          "false_alarm_rate": 0.0,
+          "false_alarm_rate_exact": "0/12",
+          "min_hit_floor": 0.8,
+          "max_far_cap": 0.25,
+          "hit_requirement_met": true,
+          "far_requirement_met": true
+        }
+      }
+    },
+    {
+      "distance_limit": 0.15,
+      "margin": 0.05,
+      "feasible": true,
+      "min_room_hit_rate": 1.0,
+      "min_room_hit_rate_exact": "1",
+      "mean_room_false_alarm_rate": 0.041666666666666664,
+      "mean_room_false_alarm_rate_exact": "1/24",
+      "rooms": {
+        "H1": {
+          "normal_recordings": 6,
+          "anomaly_recordings": 6,
+          "total_recordings": 12,
+          "hits": 6,
+          "false_alarms": 1,
+          "hit_rate": 1.0,
+          "hit_rate_exact": "6/6",
+          "false_alarm_rate": 0.08333333333333333,
+          "false_alarm_rate_exact": "1/12",
+          "min_hit_floor": 0.8,
+          "max_far_cap": 0.25,
+          "hit_requirement_met": true,
+          "far_requirement_met": true
+        },
+        "H2": {
+          "normal_recordings": 6,
+          "anomaly_recordings": 6,
+          "total_recordings": 12,
+          "hits": 6,
+          "false_alarms": 0,
+          "hit_rate": 1.0,
+          "hit_rate_exact": "6/6",
+          "false_alarm_rate": 0.0,
+          "false_alarm_rate_exact": "0/12",
+          "min_hit_floor": 0.8,
+          "max_far_cap": 0.25,
+          "hit_requirement_met": true,
+          "far_requirement_met": true
+        }
+      }
+    },
+    {
+      "distance_limit": 0.14,
+      "margin": 0.02,
+      "feasible": true,
+      "min_room_hit_rate": 0.8333333333333334,
+      "min_room_hit_rate_exact": "5/6",
+      "mean_room_false_alarm_rate": 0.041666666666666664,
+      "mean_room_false_alarm_rate_exact": "1/24",
+      "rooms": {
+        "H1": {
+          "normal_recordings": 6,
+          "anomaly_recordings": 6,
+          "total_recordings": 12,
+          "hits": 6,
+          "false_alarms": 1,
+          "hit_rate": 1.0,
+          "hit_rate_exact": "6/6",
+          "false_alarm_rate": 0.08333333333333333,
+          "false_alarm_rate_exact": "1/12",
+          "min_hit_floor": 0.8,
+          "max_far_cap": 0.25,
+          "hit_requirement_met": true,
+          "far_requirement_met": true
+        },
+        "H2": {
+          "normal_recordings": 6,
+          "anomaly_recordings": 6,
+          "total_recordings": 12,
+          "hits": 5,
+          "false_alarms": 0,
+          "hit_rate": 0.8333333333333334,
+          "hit_rate_exact": "5/6",
+          "false_alarm_rate": 0.0,
+          "false_alarm_rate_exact": "0/12",
+          "min_hit_floor": 0.8,
+          "max_far_cap": 0.25,
+          "hit_requirement_met": true,
+          "far_requirement_met": true
+        }
+      }
+    },
+    {
+      "distance_limit": 0.12,
+      "margin": 0.03,
+      "feasible": true,
+      "min_room_hit_rate": 0.8333333333333334,
+      "min_room_hit_rate_exact": "5/6",
+      "mean_room_false_alarm_rate": 0.041666666666666664,
+      "mean_room_false_alarm_rate_exact": "1/24",
+      "rooms": {
+        "H1": {
+          "normal_recordings": 6,
+          "anomaly_recordings": 6,
+          "total_recordings": 12,
+          "hits": 6,
+          "false_alarms": 1,
+          "hit_rate": 1.0,
+          "hit_rate_exact": "6/6",
+          "false_alarm_rate": 0.08333333333333333,
+          "false_alarm_rate_exact": "1/12",
+          "min_hit_floor": 0.8,
+          "max_far_cap": 0.25,
+          "hit_requirement_met": true,
+          "far_requirement_met": true
+        },
+        "H2": {
+          "normal_recordings": 6,
+          "anomaly_recordings": 6,
+          "total_recordings": 12,
+          "hits": 5,
+          "false_alarms": 0,
+          "hit_rate": 0.8333333333333334,
+          "hit_rate_exact": "5/6",
+          "false_alarm_rate": 0.0,
+          "false_alarm_rate_exact": "0/12",
+          "min_hit_floor": 0.8,
+          "max_far_cap": 0.25,
+          "hit_requirement_met": true,
+          "far_requirement_met": true
+        }
+      }
+    },
+    {
+      "distance_limit": 0.1,
+      "margin": 0.04,
+      "feasible": false,
+      "min_room_hit_rate": 0.6666666666666666,
+      "min_room_hit_rate_exact": "2/3",
+      "mean_room_false_alarm_rate": 0.041666666666666664,
+      "mean_room_false_alarm_rate_exact": "1/24",
+      "rooms": {
+        "H1": {
+          "normal_recordings": 6,
+          "anomaly_recordings": 6,
+          "total_recordings": 12,
+          "hits": 6,
+          "false_alarms": 1,
+          "hit_rate": 1.0,
+          "hit_rate_exact": "6/6",
+          "false_alarm_rate": 0.08333333333333333,
+          "false_alarm_rate_exact": "1/12",
+          "min_hit_floor": 0.8,
+          "max_far_cap": 0.25,
+          "hit_requirement_met": true,
+          "far_requirement_met": true
+        },
+        "H2": {
+          "normal_recordings": 6,
+          "anomaly_recordings": 6,
+          "total_recordings": 12,
+          "hits": 4,
+          "false_alarms": 0,
+          "hit_rate": 0.6666666666666666,
+          "hit_rate_exact": "4/6",
+          "false_alarm_rate": 0.0,
+          "false_alarm_rate_exact": "0/12",
+          "min_hit_floor": 0.8,
+          "max_far_cap": 0.25,
+          "hit_requirement_met": false,
+          "far_requirement_met": true
+        }
+      }
+    }
+  ],
+  "selected": {
+    "distance_limit": 0.15,
+    "margin": 0.05,
+    "ranking": {
+      "min_room_hit_rate": 1.0,
+      "min_room_hit_rate_exact": "1",
+      "mean_room_false_alarm_rate": 0.041666666666666664,
+      "mean_room_false_alarm_rate_exact": "1/24"
+    },
+    "rooms": {
+      "H1": {
+        "normal_recordings": 6,
+        "anomaly_recordings": 6,
+        "total_recordings": 12,
+        "hits": 6,
+        "false_alarms": 1,
+        "hit_rate": 1.0,
+        "hit_rate_exact": "6/6",
+        "false_alarm_rate": 0.08333333333333333,
+        "false_alarm_rate_exact": "1/12",
+        "min_hit_floor": 0.8,
+        "max_far_cap": 0.25,
+        "hit_requirement_met": true,
+        "far_requirement_met": true
+      },
+      "H2": {
+        "normal_recordings": 6,
+        "anomaly_recordings": 6,
+        "total_recordings": 12,
+        "hits": 6,
+        "false_alarms": 0,
+        "hit_rate": 1.0,
+        "hit_rate_exact": "6/6",
+        "false_alarm_rate": 0.0,
+        "false_alarm_rate_exact": "0/12",
+        "min_hit_floor": 0.8,
+        "max_far_cap": 0.25,
+        "hit_requirement_met": true,
+        "far_requirement_met": true
+      }
+    },
+    "recordings": [
+      {
+        "room_id": "H1",
+        "recording_id": "h1-normal-00",
+        "review": "normal",
+        "label": null,
+        "hit": false,
+        "false_alarm": true,
+        "events": [
+          {
+            "label": "bearing_alarm",
+            "start_seconds": 0.0,
+            "end_seconds": 1.984,
+            "confidence": 0.8377062128628496,
+            "start_sample": 0,
+            "end_sample": 7936
+          }
+        ]
+      },
+      {
+        "room_id": "H1",
+        "recording_id": "h1-normal-01",
+        "review": "normal",
+        "label": null,
+        "hit": false,
+        "false_alarm": false,
+        "events": []
+      },
+      {
+        "room_id": "H1",
+        "recording_id": "h1-normal-02",
+        "review": "normal",
+        "label": null,
+        "hit": false,
+        "false_alarm": false,
+        "events": []
+      },
+      {
+        "room_id": "H1",
+        "recording_id": "h1-normal-03",
+        "review": "normal",
+        "label": null,
+        "hit": false,
+        "false_alarm": false,
+        "events": []
+      },
+      {
+        "room_id": "H1",
+        "recording_id": "h1-normal-04",
+        "review": "normal",
+        "label": null,
+        "hit": false,
+        "false_alarm": false,
+        "events": []
+      },
+      {
+        "room_id": "H1",
+        "recording_id": "h1-normal-05",
+        "review": "normal",
+        "label": null,
+        "hit": false,
+        "false_alarm": false,
+        "events": []
+      },
+      {
+        "room_id": "H1",
+        "recording_id": "h1-bearing-00",
+        "review": "anomaly",
+        "label": "bearing_alarm",
+        "hit": true,
+        "false_alarm": false,
+        "events": [
+          {
+            "label": "bearing_alarm",
+            "start_seconds": 0.464,
+            "end_seconds": 0.88,
+            "confidence": 0.7698682756430961,
+            "start_sample": 1856,
+            "end_sample": 3520
+          }
+        ]
+      },
+      {
+        "room_id": "H1",
+        "recording_id": "h1-bearing-01",
+        "review": "anomaly",
+        "label": "bearing_alarm",
+        "hit": true,
+        "false_alarm": false,
+        "events": [
+          {
+            "label": "bearing_alarm",
+            "start_seconds": 0.464,
+            "end_seconds": 0.88,
+            "confidence": 0.7935883273721209,
+            "start_sample": 1856,
+            "end_sample": 3520
+          }
+        ]
+      },
+      {
+        "room_id": "H1",
+        "recording_id": "h1-bearing-02",
+        "review": "anomaly",
+        "label": "bearing_alarm",
+        "hit": true,
+        "false_alarm": false,
+        "events": [
+          {
+            "label": "bearing_alarm",
+            "start_seconds": 0.464,
+            "end_seconds": 0.88,
+            "confidence": 0.7866424065292786,
+            "start_sample": 1856,
+            "end_sample": 3520
+          }
+        ]
+      },
+      {
+        "room_id": "H1",
+        "recording_id": "h1-chime-00",
+        "review": "anomaly",
+        "label": "fan_chime",
+        "hit": true,
+        "false_alarm": false,
+        "events": [
+          {
+            "label": "fan_chime",
+            "start_seconds": 0.464,
+            "end_seconds": 0.848,
+            "confidence": 0.7331184933547397,
+            "start_sample": 1856,
+            "end_sample": 3392
+          }
+        ]
+      },
+      {
+        "room_id": "H1",
+        "recording_id": "h1-chime-01",
+        "review": "anomaly",
+        "label": "fan_chime",
+        "hit": true,
+        "false_alarm": false,
+        "events": [
+          {
+            "label": "fan_chime",
+            "start_seconds": 0.464,
+            "end_seconds": 0.88,
+            "confidence": 0.6663240505690111,
+            "start_sample": 1856,
+            "end_sample": 3520
+          }
+        ]
+      },
+      {
+        "room_id": "H1",
+        "recording_id": "h1-chime-02",
+        "review": "anomaly",
+        "label": "fan_chime",
+        "hit": true,
+        "false_alarm": false,
+        "events": [
+          {
+            "label": "fan_chime",
+            "start_seconds": 0.464,
+            "end_seconds": 0.848,
+            "confidence": 0.7292445501349457,
+            "start_sample": 1856,
+            "end_sample": 3392
+          }
+        ]
+      },
+      {
+        "room_id": "H2",
+        "recording_id": "h2-normal-00",
+        "review": "normal",
+        "label": null,
+        "hit": false,
+        "false_alarm": false,
+        "events": []
+      },
+      {
+        "room_id": "H2",
+        "recording_id": "h2-normal-01",
+        "review": "normal",
+        "label": null,
+        "hit": false,
+        "false_alarm": false,
+        "events": []
+      },
+      {
+        "room_id": "H2",
+        "recording_id": "h2-normal-02",
+        "review": "normal",
+        "label": null,
+        "hit": false,
+        "false_alarm": false,
+        "events": []
+      },
+      {
+        "room_id": "H2",
+        "recording_id": "h2-normal-03",
+        "review": "normal",
+        "label": null,
+        "hit": false,
+        "false_alarm": false,
+        "events": []
+      },
+      {
+        "room_id": "H2",
+        "recording_id": "h2-normal-04",
+        "review": "normal",
+        "label": null,
+        "hit": false,
+        "false_alarm": false,
+        "events": []
+      },
+      {
+        "room_id": "H2",
+        "recording_id": "h2-normal-05",
+        "review": "normal",
+        "label": null,
+        "hit": false,
+        "false_alarm": false,
+        "events": []
+      },
+      {
+        "room_id": "H2",
+        "recording_id": "h2-bearing-00",
+        "review": "anomaly",
+        "label": "bearing_alarm",
+        "hit": true,
+        "false_alarm": false,
+        "events": [
+          {
+            "label": "bearing_alarm",
+            "start_seconds": 0.464,
+            "end_seconds": 0.816,
+            "confidence": 0.8065658714422277,
+            "start_sample": 1856,
+            "end_sample": 3264
+          }
+        ]
+      },
+      {
+        "room_id": "H2",
+        "recording_id": "h2-bearing-01",
+        "review": "anomaly",
+        "label": "bearing_alarm",
+        "hit": true,
+        "false_alarm": false,
+        "events": [
+          {
+            "label": "bearing_alarm",
+            "start_seconds": 0.464,
+            "end_seconds": 0.848,
+            "confidence": 0.800181050656392,
+            "start_sample": 1856,
+            "end_sample": 3392
+          }
+        ]
+      },
+      {
+        "room_id": "H2",
+        "recording_id": "h2-bearing-02",
+        "review": "anomaly",
+        "label": "bearing_alarm",
+        "hit": true,
+        "false_alarm": false,
+        "events": [
+          {
+            "label": "bearing_alarm",
+            "start_seconds": 0.464,
+            "end_seconds": 0.848,
+            "confidence": 0.2461951703974773,
+            "start_sample": 1856,
+            "end_sample": 3392
+          }
+        ]
+      },
+      {
+        "room_id": "H2",
+        "recording_id": "h2-chime-00",
+        "review": "anomaly",
+        "label": "fan_chime",
+        "hit": true,
+        "false_alarm": false,
+        "events": [
+          {
+            "label": "fan_chime",
+            "start_seconds": 0.464,
+            "end_seconds": 0.816,
+            "confidence": 0.7149683528354193,
+            "start_sample": 1856,
+            "end_sample": 3264
+          }
+        ]
+      },
+      {
+        "room_id": "H2",
+        "recording_id": "h2-chime-01",
+        "review": "anomaly",
+        "label": "fan_chime",
+        "hit": true,
+        "false_alarm": false,
+        "events": [
+          {
+            "label": "fan_chime",
+            "start_seconds": 0.464,
+            "end_seconds": 0.848,
+            "confidence": 0.7153867979309048,
+            "start_sample": 1856,
+            "end_sample": 3392
+          }
+        ]
+      },
+      {
+        "room_id": "H2",
+        "recording_id": "h2-chime-02",
+        "review": "anomaly",
+        "label": "fan_chime",
+        "hit": true,
+        "false_alarm": false,
+        "events": [
+          {
+            "label": "fan_chime",
+            "start_seconds": 0.496,
+            "end_seconds": 0.848,
+            "confidence": 0.03864623452386153,
+            "start_sample": 1984,
+            "end_sample": 3392
+          }
+        ]
+      }
+    ]
+  },
+  "delivered_model": {
+    "schema": "reedcall-acoustics-room-model/1",
+    "grid": {
+      "window_ms": 64,
+      "hop_ms": 32
+    },
+    "prototypes": [
+      {
+        "label": "bearing_alarm",
+        "vector": [
+          0.9521127878152162,
+          0.0327063086199601,
+          0.006826739815217362,
+          0.008354163749606186,
+          0.16912753004427578,
+          0.2668576600095348,
+          0.03985319303860152
+        ],
+        "samples": 63
+      },
+      {
+        "label": "fan_chime",
+        "vector": [
+          0.04319406312497974,
+          0.018754601649785287,
+          0.926431624649193,
+          0.01161971057604187,
+          0.5237134998779801,
+          0.7236434987942817,
+          0.046914516414079316
+        ],
+        "samples": 63
+      }
+    ],
+    "weights": [
+      0.08328225888070402,
+      0.15107812246513125,
+      0.07761483524530469,
+      0.23423365630622828,
+      0.18241413951243557,
+      0.17471248999958283,
+      0.09666449759061345
+    ],
+    "energy_floor": 0.025,
+    "distance_limit": 0.15,
+    "margin": 0.05,
+    "training": {
+      "training_recording_count": 8,
+      "training_rooms": [
+        "T1",
+        "T2"
+      ],
+      "rooms_by_label": {
+        "bearing_alarm": [
+          "T1",
+          "T2"
+        ],
+        "fan_chime": [
+          "T1",
+          "T2"
+        ]
+      },
+      "recording_counts_by_label_room": {
+        "bearing_alarm@T1": 2,
+        "bearing_alarm@T2": 2,
+        "fan_chime@T1": 2,
+        "fan_chime@T2": 2
+      },
+      "holdout_recording_count": 24,
+      "holdout_rooms": [
+        "H1",
+        "H2"
+      ]
+    }
+  }
+}

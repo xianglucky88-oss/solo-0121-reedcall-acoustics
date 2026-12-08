@@ -56,6 +56,9 @@ def inspection_demo():
 def run(case):
     if case == 'inspection':
         return inspection_demo()
+    if case == 'acceptance':
+        from examples.multi_room_demo import compact_summary, run_demo_summary
+        return compact_summary(run_demo_summary())
     model, signal = case_data()
     if case == 'reject':
         values = (0.0,) * 1024 + chirp(750, 0.33) + (0.0,) * 1024

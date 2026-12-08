@@ -1,0 +1,69 @@
+{
+  "schema": "multi-room-acceptance-report/1",
+  "dataset": "condenser-fan-multiroom-incomplete-missing-anomaly",
+  "status": "blocked",
+  "block_reason": "holdout_room_incomplete",
+  "block_reasons": [
+    {
+      "code": "holdout_room_incomplete",
+      "details": {
+        "rooms": {
+          "H2": {
+            "missing_reviews": [
+              "anomaly"
+            ]
+          }
+        }
+      }
+    }
+  ],
+  "rooms": [
+    "H1",
+    "H2"
+  ],
+  "requirements": {
+    "H1": {
+      "max_far": 0.25,
+      "min_hit": 0.8,
+      "max_far_exact": "1/4",
+      "min_hit_exact": "4/5"
+    },
+    "H2": {
+      "max_far": 0.25,
+      "min_hit": 0.8,
+      "max_far_exact": "1/4",
+      "min_hit_exact": "4/5"
+    }
+  },
+  "training": {
+    "training_recording_count": 8,
+    "training_rooms": [
+      "T1",
+      "T2"
+    ],
+    "rooms_by_label": {
+      "bearing_alarm": [
+        "T1",
+        "T2"
+      ],
+      "fan_chime": [
+        "T1",
+        "T2"
+      ]
+    },
+    "recording_counts_by_label_room": {
+      "bearing_alarm@T1": 2,
+      "bearing_alarm@T2": 2,
+      "fan_chime@T1": 2,
+      "fan_chime@T2": 2
+    },
+    "holdout_recording_count": 18,
+    "holdout_rooms": [
+      "H1",
+      "H2"
+    ]
+  },
+  "candidate_results": [],
+  "selected": null,
+  "delivered_model": null
+}

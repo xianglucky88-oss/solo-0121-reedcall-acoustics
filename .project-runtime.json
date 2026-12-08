@@ -22,6 +22,10 @@
     {
       "workflow_id": "inspection",
       "command": "python3 -m examples.demo inspection"
+    },
+    {
+      "workflow_id": "multi_room_acceptance",
+      "command": "python3 -m examples.demo acceptance"
     }
   ]
 }

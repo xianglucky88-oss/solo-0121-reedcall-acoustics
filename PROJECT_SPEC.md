@@ -40,6 +40,19 @@
 - 同一次告警保留多来源证据，重复出现达到门槛后触发检修。
 - 短于分析窗的切片不贡献覆盖，重复文件键对应不同录音时拒绝。
 
+### 面向多机房的模型验收
+
+`python3 -m examples.demo acceptance`（完整 CLI：`python3 -m examples.multi_room_demo demo|build|run|replay`）
+
+- 训练与留验录音均带机房编号和录音编号，留验机房不得出现在训练材料中；清单为 `reedcall-multi-room-manifest/1` JSON + 16 位 PCM WAV。
+- 类别原型对有该类训练录音的各机房等权平均；特征权重的同类散布按机房等权、跨类别等权两级聚合，仍使用原有 7 维观测、加权 RMS 距离与 `detect` 成段事件口径。
+- 同一训练机房整套录音同份数补录（采样内容相同、录音编号独立）后，公开原型坐标与权重逐项绝对偏差须 ≤ 1e-9（实现为位级一致），同一留验录音的事件类别、样点边界与发布结论不变。
+- 每个留验机房提供完全审阅正常录音与只含一种已知异常的录音；正常录音出现任意异常计误报，异常录音出现本类事件计命中、出现其他类别计误报，每条录音命中/误报各至多一次。
+- 逐机房给异常命中率（命中异常录音/异常录音数）与误报率（误报录音/全部留验录音数）；发布方的有限组候选门槛 `(distance_limit, margin)` 所有机房共用，须满足各机房自身上下限。
+- 合格配置按“最大化最低机房命中率 → 最小化机房平均误报率 → 较小距离上限 → 较大距离差下限”选定；对外输出选中门槛、各机房计数与逐录音事件，交付模型经原有 `detect` 入口复放须复现报告。
+- 机房重叠（`training_holdout_room_overlap`）、留验机房缺正常/异常录音（`holdout_room_incomplete`）、无共同达标门槛（`no_common_threshold`）分别给出可区分阻断原因，本轮不交付可发布模型。
+- 离线确定性合成样例覆盖发布、补录不变性与全部阻断分支；`python3 -m unittest discover -s tests` 为验收测试。
+
 ## 职责与接口
 
 | 模块 | 职责 |
@@ -75,5 +88,8 @@
 | `reedcall_acoustics/metrics.py` | 按命中和缺失的数量汇总事件检测质量 |
 | `reedcall_acoustics/evaluation.py` | 输出逐类评估、总体指标、已配对索引和平均交并比 |
 | `reedcall_acoustics/inspection.py` | 按绝对时基合并多采集器告警和录音覆盖，并判定检修或补录 |
+| `reedcall_acoustics/room_dataset.py` | 带机房/录音编号的数据结构、机房上下限与候选门槛、清单加载、同机房整套补录复制 |
+| `reedcall_acoustics/room_training.py` | 机房等权原型、两级等权散布特征权重、补录不变性核验 |
+| `reedcall_acoustics/acceptance.py` | 多机房候选评估、录音级命中误报计数、字典序选门槛、报告、模型序列化与原入口复放 |
 
 用户可通过 `__init__.py` 导出的入口直接组合上述模块。示例数据及调用方式位于 `examples/demo.py`。验证覆盖离线示例的计算结果、边界和拒绝行为。自动化测试套件延后维护。

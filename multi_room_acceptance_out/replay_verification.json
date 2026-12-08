@@ -1,0 +1,366 @@
+{
+  "schema": "multi-room-replay-verification/1",
+  "manifest": "/workspace/multi_room_acceptance_out/manifest.json",
+  "model": "/workspace/multi_room_acceptance_out/delivered_model.json",
+  "report": "/workspace/multi_room_acceptance_out/acceptance_report.json",
+  "entry": "reedcall_acoustics.detection.detect",
+  "reproduced": true,
+  "differences": [],
+  "threshold": {
+    "distance_limit": 0.15,
+    "margin": 0.05
+  },
+  "rooms": {
+    "H1": {
+      "normal_recordings": 6,
+      "anomaly_recordings": 6,
+      "hits": 6,
+      "false_alarms": 1,
+      "hit_rate": 1.0,
+      "false_alarm_rate": 0.08333333333333333
+    },
+    "H2": {
+      "normal_recordings": 6,
+      "anomaly_recordings": 6,
+      "hits": 6,
+      "false_alarms": 0,
+      "hit_rate": 1.0,
+      "false_alarm_rate": 0.0
+    }
+  },
+  "recordings": [
+    {
+      "room_id": "H1",
+      "recording_id": "h1-normal-00",
+      "review": "normal",
+      "label": null,
+      "hit": false,
+      "false_alarm": true,
+      "events": [
+        {
+          "label": "bearing_alarm",
+          "start_seconds": 0.0,
+          "end_seconds": 1.984,
+          "confidence": 0.8377062128628496,
+          "start_sample": 0,
+          "end_sample": 7936
+        }
+      ]
+    },
+    {
+      "room_id": "H1",
+      "recording_id": "h1-normal-01",
+      "review": "normal",
+      "label": null,
+      "hit": false,
+      "false_alarm": false,
+      "events": []
+    },
+    {
+      "room_id": "H1",
+      "recording_id": "h1-normal-02",
+      "review": "normal",
+      "label": null,
+      "hit": false,
+      "false_alarm": false,
+      "events": []
+    },
+    {
+      "room_id": "H1",
+      "recording_id": "h1-normal-03",
+      "review": "normal",
+      "label": null,
+      "hit": false,
+      "false_alarm": false,
+      "events": []
+    },
+    {
+      "room_id": "H1",
+      "recording_id": "h1-normal-04",
+      "review": "normal",
+      "label": null,
+      "hit": false,
+      "false_alarm": false,
+      "events": []
+    },
+    {
+      "room_id": "H1",
+      "recording_id": "h1-normal-05",
+      "review": "normal",
+      "label": null,
+      "hit": false,
+      "false_alarm": false,
+      "events": []
+    },
+    {
+      "room_id": "H1",
+      "recording_id": "h1-bearing-00",
+      "review": "anomaly",
+      "label": "bearing_alarm",
+      "hit": true,
+      "false_alarm": false,
+      "events": [
+        {
+          "label": "bearing_alarm",
+          "start_seconds": 0.464,
+          "end_seconds": 0.88,
+          "confidence": 0.7698682756430961,
+          "start_sample": 1856,
+          "end_sample": 3520
+        }
+      ]
+    },
+    {
+      "room_id": "H1",
+      "recording_id": "h1-bearing-01",
+      "review": "anomaly",
+      "label": "bearing_alarm",
+      "hit": true,
+      "false_alarm": false,
+      "events": [
+        {
+          "label": "bearing_alarm",
+          "start_seconds": 0.464,
+          "end_seconds": 0.88,
+          "confidence": 0.7935883273721209,
+          "start_sample": 1856,
+          "end_sample": 3520
+        }
+      ]
+    },
+    {
+      "room_id": "H1",
+      "recording_id": "h1-bearing-02",
+      "review": "anomaly",
+      "label": "bearing_alarm",
+      "hit": true,
+      "false_alarm": false,
+      "events": [
+        {
+          "label": "bearing_alarm",
+          "start_seconds": 0.464,
+          "end_seconds": 0.88,
+          "confidence": 0.7866424065292786,
+          "start_sample": 1856,
+          "end_sample": 3520
+        }
+      ]
+    },
+    {
+      "room_id": "H1",
+      "recording_id": "h1-chime-00",
+      "review": "anomaly",
+      "label": "fan_chime",
+      "hit": true,
+      "false_alarm": false,
+      "events": [
+        {
+          "label": "fan_chime",
+          "start_seconds": 0.464,
+          "end_seconds": 0.848,
+          "confidence": 0.7331184933547397,
+          "start_sample": 1856,
+          "end_sample": 3392
+        }
+      ]
+    },
+    {
+      "room_id": "H1",
+      "recording_id": "h1-chime-01",
+      "review": "anomaly",
+      "label": "fan_chime",
+      "hit": true,
+      "false_alarm": false,
+      "events": [
+        {
+          "label": "fan_chime",
+          "start_seconds": 0.464,
+          "end_seconds": 0.88,
+          "confidence": 0.6663240505690111,
+          "start_sample": 1856,
+          "end_sample": 3520
+        }
+      ]
+    },
+    {
+      "room_id": "H1",
+      "recording_id": "h1-chime-02",
+      "review": "anomaly",
+      "label": "fan_chime",
+      "hit": true,
+      "false_alarm": false,
+      "events": [
+        {
+          "label": "fan_chime",
+          "start_seconds": 0.464,
+          "end_seconds": 0.848,
+          "confidence": 0.7292445501349457,
+          "start_sample": 1856,
+          "end_sample": 3392
+        }
+      ]
+    },
+    {
+      "room_id": "H2",
+      "recording_id": "h2-normal-00",
+      "review": "normal",
+      "label": null,
+      "hit": false,
+      "false_alarm": false,
+      "events": []
+    },
+    {
+      "room_id": "H2",
+      "recording_id": "h2-normal-01",
+      "review": "normal",
+      "label": null,
+      "hit": false,
+      "false_alarm": false,
+      "events": []
+    },
+    {
+      "room_id": "H2",
+      "recording_id": "h2-normal-02",
+      "review": "normal",
+      "label": null,
+      "hit": false,
+      "false_alarm": false,
+      "events": []
+    },
+    {
+      "room_id": "H2",
+      "recording_id": "h2-normal-03",
+      "review": "normal",
+      "label": null,
+      "hit": false,
+      "false_alarm": false,
+      "events": []
+    },
+    {
+      "room_id": "H2",
+      "recording_id": "h2-normal-04",
+      "review": "normal",
+      "label": null,
+      "hit": false,
+      "false_alarm": false,
+      "events": []
+    },
+    {
+      "room_id": "H2",
+      "recording_id": "h2-normal-05",
+      "review": "normal",
+      "label": null,
+      "hit": false,
+      "false_alarm": false,
+      "events": []
+    },
+    {
+      "room_id": "H2",
+      "recording_id": "h2-bearing-00",
+      "review": "anomaly",
+      "label": "bearing_alarm",
+      "hit": true,
+      "false_alarm": false,
+      "events": [
+        {
+          "label": "bearing_alarm",
+          "start_seconds": 0.464,
+          "end_seconds": 0.816,
+          "confidence": 0.8065658714422277,
+          "start_sample": 1856,
+          "end_sample": 3264
+        }
+      ]
+    },
+    {
+      "room_id": "H2",
+      "recording_id": "h2-bearing-01",
+      "review": "anomaly",
+      "label": "bearing_alarm",
+      "hit": true,
+      "false_alarm": false,
+      "events": [
+        {
+          "label": "bearing_alarm",
+          "start_seconds": 0.464,
+          "end_seconds": 0.848,
+          "confidence": 0.800181050656392,
+          "start_sample": 1856,
+          "end_sample": 3392
+        }
+      ]
+    },
+    {
+      "room_id": "H2",
+      "recording_id": "h2-bearing-02",
+      "review": "anomaly",
+      "label": "bearing_alarm",
+      "hit": true,
+      "false_alarm": false,
+      "events": [
+        {
+          "label": "bearing_alarm",
+          "start_seconds": 0.464,
+          "end_seconds": 0.848,
+          "confidence": 0.2461951703974773,
+          "start_sample": 1856,
+          "end_sample": 3392
+        }
+      ]
+    },
+    {
+      "room_id": "H2",
+      "recording_id": "h2-chime-00",
+      "review": "anomaly",
+      "label": "fan_chime",
+      "hit": true,
+      "false_alarm": false,
+      "events": [
+        {
+          "label": "fan_chime",
+          "start_seconds": 0.464,
+          "end_seconds": 0.816,
+          "confidence": 0.7149683528354193,
+          "start_sample": 1856,
+          "end_sample": 3264
+        }
+      ]
+    },
+    {
+      "room_id": "H2",
+      "recording_id": "h2-chime-01",
+      "review": "anomaly",
+      "label": "fan_chime",
+      "hit": true,
+      "false_alarm": false,
+      "events": [
+        {
+          "label": "fan_chime",
+          "start_seconds": 0.464,
+          "end_seconds": 0.848,
+          "confidence": 0.7153867979309048,
+          "start_sample": 1856,
+          "end_sample": 3392
+        }
+      ]
+    },
+    {
+      "room_id": "H2",
+      "recording_id": "h2-chime-02",
+      "review": "anomaly",
+      "label": "fan_chime",
+      "hit": true,
+      "false_alarm": false,
+      "events": [
+        {
+          "label": "fan_chime",
+          "start_seconds": 0.496,
+          "end_seconds": 0.848,
+          "confidence": 0.03864623452386153,
+          "start_sample": 1984,
+          "end_sample": 3392
+        }
+      ]
+    }
+  ]
+}

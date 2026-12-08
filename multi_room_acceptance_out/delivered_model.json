@@ -1,0 +1,75 @@
+{
+  "schema": "reedcall-acoustics-room-model/1",
+  "grid": {
+    "window_ms": 64,
+    "hop_ms": 32
+  },
+  "prototypes": [
+    {
+      "label": "bearing_alarm",
+      "vector": [
+        0.9521127878152162,
+        0.0327063086199601,
+        0.006826739815217362,
+        0.008354163749606186,
+        0.16912753004427578,
+        0.2668576600095348,
+        0.03985319303860152
+      ],
+      "samples": 63
+    },
+    {
+      "label": "fan_chime",
+      "vector": [
+        0.04319406312497974,
+        0.018754601649785287,
+        0.926431624649193,
+        0.01161971057604187,
+        0.5237134998779801,
+        0.7236434987942817,
+        0.046914516414079316
+      ],
+      "samples": 63
+    }
+  ],
+  "weights": [
+    0.08328225888070402,
+    0.15107812246513125,
+    0.07761483524530469,
+    0.23423365630622828,
+    0.18241413951243557,
+    0.17471248999958283,
+    0.09666449759061345
+  ],
+  "energy_floor": 0.025,
+  "distance_limit": 0.15,
+  "margin": 0.05,
+  "training": {
+    "training_recording_count": 8,
+    "training_rooms": [
+      "T1",
+      "T2"
+    ],
+    "rooms_by_label": {
+      "bearing_alarm": [
+        "T1",
+        "T2"
+      ],
+      "fan_chime": [
+        "T1",
+        "T2"
+      ]
+    },
+    "recording_counts_by_label_room": {
+      "bearing_alarm@T1": 2,
+      "bearing_alarm@T2": 2,
+      "fan_chime@T1": 2,
+      "fan_chime@T2": 2
+    },
+    "holdout_recording_count": 24,
+    "holdout_rooms": [
+      "H1",
+      "H2"
+    ]
+  }
+}

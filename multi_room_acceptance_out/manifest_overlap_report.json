@@ -1,0 +1,77 @@
+{
+  "schema": "multi-room-acceptance-report/1",
+  "dataset": "condenser-fan-multiroom-overlap",
+  "status": "blocked",
+  "block_reason": "training_holdout_room_overlap",
+  "block_reasons": [
+    {
+      "code": "training_holdout_room_overlap",
+      "details": {
+        "overlapping_rooms": [
+          "H1"
+        ],
+        "training_rooms": [
+          "H1",
+          "T1",
+          "T2"
+        ],
+        "holdout_rooms": [
+          "H1",
+          "H2"
+        ]
+      }
+    }
+  ],
+  "rooms": [
+    "H1",
+    "H2"
+  ],
+  "requirements": {
+    "H1": {
+      "max_far": 0.25,
+      "min_hit": 0.8,
+      "max_far_exact": "1/4",
+      "min_hit_exact": "4/5"
+    },
+    "H2": {
+      "max_far": 0.25,
+      "min_hit": 0.8,
+      "max_far_exact": "1/4",
+      "min_hit_exact": "4/5"
+    }
+  },
+  "training": {
+    "training_recording_count": 9,
+    "training_rooms": [
+      "H1",
+      "T1",
+      "T2"
+    ],
+    "rooms_by_label": {
+      "bearing_alarm": [
+        "H1",
+        "T1",
+        "T2"
+      ],
+      "fan_chime": [
+        "T1",
+        "T2"
+      ]
+    },
+    "recording_counts_by_label_room": {
+      "bearing_alarm@H1": 1,
+      "bearing_alarm@T1": 2,
+      "bearing_alarm@T2": 2,
+      "fan_chime@T1": 2,
+      "fan_chime@T2": 2
+    },
+    "holdout_recording_count": 24,
+    "holdout_rooms": [
+      "H1",
+      "H2"
+    ]
+  },
+  "candidate_results": [],
+  "selected": null,
+  "delivered_model": null
+}

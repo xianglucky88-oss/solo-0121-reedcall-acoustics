@@ -1,0 +1,1608 @@
+{
+  "schema": "multi-room-acceptance-demo/1",
+  "out_dir": "/workspace/multi_room_acceptance_out",
+  "temporary": false,
+  "release": {
+    "manifest": "/workspace/multi_room_acceptance_out/manifest.json",
+    "report": "/workspace/multi_room_acceptance_out/acceptance_report.json",
+    "model": "/workspace/multi_room_acceptance_out/delivered_model.json",
+    "status": "released",
+    "block_reason": null,
+    "selected": {
+      "distance_limit": 0.15,
+      "margin": 0.05,
+      "ranking": {
+        "min_room_hit_rate_exact": "1",
+        "mean_room_far_rate_exact": "1/24"
+      },
+      "rooms": {
+        "H1": {
+          "normal_recordings": 6,
+          "anomaly_recordings": 6,
+          "total_recordings": 12,
+          "hits": 6,
+          "false_alarms": 1,
+          "hit_rate": 1.0,
+          "false_alarm_rate": 0.08333333333333333,
+          "hit_rate_exact": "1",
+          "false_alarm_rate_exact": "1/12"
+        },
+        "H2": {
+          "normal_recordings": 6,
+          "anomaly_recordings": 6,
+          "total_recordings": 12,
+          "hits": 6,
+          "false_alarms": 0,
+          "hit_rate": 1.0,
+          "false_alarm_rate": 0.0,
+          "hit_rate_exact": "1",
+          "false_alarm_rate_exact": "0"
+        }
+      },
+      "recordings": [
+        {
+          "room_id": "H1",
+          "recording_id": "h1-normal-00",
+          "review": "normal",
+          "label": null,
+          "hit": false,
+          "false_alarm": true,
+          "events": [
+            {
+              "label": "bearing_alarm",
+              "start_seconds": 0.0,
+              "end_seconds": 1.984,
+              "confidence": 0.8377062128628496,
+              "start_sample": 0,
+              "end_sample": 7936
+            }
+          ]
+        },
+        {
+          "room_id": "H1",
+          "recording_id": "h1-normal-01",
+          "review": "normal",
+          "label": null,
+          "hit": false,
+          "false_alarm": false,
+          "events": []
+        },
+        {
+          "room_id": "H1",
+          "recording_id": "h1-normal-02",
+          "review": "normal",
+          "label": null,
+          "hit": false,
+          "false_alarm": false,
+          "events": []
+        },
+        {
+          "room_id": "H1",
+          "recording_id": "h1-normal-03",
+          "review": "normal",
+          "label": null,
+          "hit": false,
+          "false_alarm": false,
+          "events": []
+        },
+        {
+          "room_id": "H1",
+          "recording_id": "h1-normal-04",
+          "review": "normal",
+          "label": null,
+          "hit": false,
+          "false_alarm": false,
+          "events": []
+        },
+        {
+          "room_id": "H1",
+          "recording_id": "h1-normal-05",
+          "review": "normal",
+          "label": null,
+          "hit": false,
+          "false_alarm": false,
+          "events": []
+        },
+        {
+          "room_id": "H1",
+          "recording_id": "h1-bearing-00",
+          "review": "anomaly",
+          "label": "bearing_alarm",
+          "hit": true,
+          "false_alarm": false,
+          "events": [
+            {
+              "label": "bearing_alarm",
+              "start_seconds": 0.464,
+              "end_seconds": 0.88,
+              "confidence": 0.7698682756430961,
+              "start_sample": 1856,
+              "end_sample": 3520
+            }
+          ]
+        },
+        {
+          "room_id": "H1",
+          "recording_id": "h1-bearing-01",
+          "review": "anomaly",
+          "label": "bearing_alarm",
+          "hit": true,
+          "false_alarm": false,
+          "events": [
+            {
+              "label": "bearing_alarm",
+              "start_seconds": 0.464,
+              "end_seconds": 0.88,
+              "confidence": 0.7935883273721209,
+              "start_sample": 1856,
+              "end_sample": 3520
+            }
+          ]
+        },
+        {
+          "room_id": "H1",
+          "recording_id": "h1-bearing-02",
+          "review": "anomaly",
+          "label": "bearing_alarm",
+          "hit": true,
+          "false_alarm": false,
+          "events": [
+            {
+              "label": "bearing_alarm",
+              "start_seconds": 0.464,
+              "end_seconds": 0.88,
+              "confidence": 0.7866424065292786,
+              "start_sample": 1856,
+              "end_sample": 3520
+            }
+          ]
+        },
+        {
+          "room_id": "H1",
+          "recording_id": "h1-chime-00",
+          "review": "anomaly",
+          "label": "fan_chime",
+          "hit": true,
+          "false_alarm": false,
+          "events": [
+            {
+              "label": "fan_chime",
+              "start_seconds": 0.464,
+              "end_seconds": 0.848,
+              "confidence": 0.7331184933547397,
+              "start_sample": 1856,
+              "end_sample": 3392
+            }
+          ]
+        },
+        {
+          "room_id": "H1",
+          "recording_id": "h1-chime-01",
+          "review": "anomaly",
+          "label": "fan_chime",
+          "hit": true,
+          "false_alarm": false,
+          "events": [
+            {
+              "label": "fan_chime",
+              "start_seconds": 0.464,
+              "end_seconds": 0.88,
+              "confidence": 0.6663240505690111,
+              "start_sample": 1856,
+              "end_sample": 3520
+            }
+          ]
+        },
+        {
+          "room_id": "H1",
+          "recording_id": "h1-chime-02",
+          "review": "anomaly",
+          "label": "fan_chime",
+          "hit": true,
+          "false_alarm": false,
+          "events": [
+            {
+              "label": "fan_chime",
+              "start_seconds": 0.464,
+              "end_seconds": 0.848,
+              "confidence": 0.7292445501349457,
+              "start_sample": 1856,
+              "end_sample": 3392
+            }
+          ]
+        },
+        {
+          "room_id": "H2",
+          "recording_id": "h2-normal-00",
+          "review": "normal",
+          "label": null,
+          "hit": false,
+          "false_alarm": false,
+          "events": []
+        },
+        {
+          "room_id": "H2",
+          "recording_id": "h2-normal-01",
+          "review": "normal",
+          "label": null,
+          "hit": false,
+          "false_alarm": false,
+          "events": []
+        },
+        {
+          "room_id": "H2",
+          "recording_id": "h2-normal-02",
+          "review": "normal",
+          "label": null,
+          "hit": false,
+          "false_alarm": false,
+          "events": []
+        },
+        {
+          "room_id": "H2",
+          "recording_id": "h2-normal-03",
+          "review": "normal",
+          "label": null,
+          "hit": false,
+          "false_alarm": false,
+          "events": []
+        },
+        {
+          "room_id": "H2",
+          "recording_id": "h2-normal-04",
+          "review": "normal",
+          "label": null,
+          "hit": false,
+          "false_alarm": false,
+          "events": []
+        },
+        {
+          "room_id": "H2",
+          "recording_id": "h2-normal-05",
+          "review": "normal",
+          "label": null,
+          "hit": false,
+          "false_alarm": false,
+          "events": []
+        },
+        {
+          "room_id": "H2",
+          "recording_id": "h2-bearing-00",
+          "review": "anomaly",
+          "label": "bearing_alarm",
+          "hit": true,
+          "false_alarm": false,
+          "events": [
+            {
+              "label": "bearing_alarm",
+              "start_seconds": 0.464,
+              "end_seconds": 0.816,
+              "confidence": 0.8065658714422277,
+              "start_sample": 1856,
+              "end_sample": 3264
+            }
+          ]
+        },
+        {
+          "room_id": "H2",
+          "recording_id": "h2-bearing-01",
+          "review": "anomaly",
+          "label": "bearing_alarm",
+          "hit": true,
+          "false_alarm": false,
+          "events": [
+            {
+              "label": "bearing_alarm",
+              "start_seconds": 0.464,
+              "end_seconds": 0.848,
+              "confidence": 0.800181050656392,
+              "start_sample": 1856,
+              "end_sample": 3392
+            }
+          ]
+        },
+        {
+          "room_id": "H2",
+          "recording_id": "h2-bearing-02",
+          "review": "anomaly",
+          "label": "bearing_alarm",
+          "hit": true,
+          "false_alarm": false,
+          "events": [
+            {
+              "label": "bearing_alarm",
+              "start_seconds": 0.464,
+              "end_seconds": 0.848,
+              "confidence": 0.2461951703974773,
+              "start_sample": 1856,
+              "end_sample": 3392
+            }
+          ]
+        },
+        {
+          "room_id": "H2",
+          "recording_id": "h2-chime-00",
+          "review": "anomaly",
+          "label": "fan_chime",
+          "hit": true,
+          "false_alarm": false,
+          "events": [
+            {
+              "label": "fan_chime",
+              "start_seconds": 0.464,
+              "end_seconds": 0.816,
+              "confidence": 0.7149683528354193,
+              "start_sample": 1856,
+              "end_sample": 3264
+            }
+          ]
+        },
+        {
+          "room_id": "H2",
+          "recording_id": "h2-chime-01",
+          "review": "anomaly",
+          "label": "fan_chime",
+          "hit": true,
+          "false_alarm": false,
+          "events": [
+            {
+              "label": "fan_chime",
+              "start_seconds": 0.464,
+              "end_seconds": 0.848,
+              "confidence": 0.7153867979309048,
+              "start_sample": 1856,
+              "end_sample": 3392
+            }
+          ]
+        },
+        {
+          "room_id": "H2",
+          "recording_id": "h2-chime-02",
+          "review": "anomaly",
+          "label": "fan_chime",
+          "hit": true,
+          "false_alarm": false,
+          "events": [
+            {
+              "label": "fan_chime",
+              "start_seconds": 0.496,
+              "end_seconds": 0.848,
+              "confidence": 0.03864623452386153,
+              "start_sample": 1984,
+              "end_sample": 3392
+            }
+          ]
+        }
+      ]
+    },
+    "replay": {
+      "reproduced": true,
+      "differences": [],
+      "verification_file": "/workspace/multi_room_acceptance_out/replay_verification.json"
+    },
+    "candidate_table": [
+      {
+        "distance_limit": 0.26,
+        "margin": 0.0,
+        "feasible": true,
+        "min_hit_rate_exact": "1",
+        "mean_far_rate_exact": "1/8",
+        "rooms": {
+          "H1": {
+            "normal_recordings": 6,
+            "anomaly_recordings": 6,
+            "total_recordings": 12,
+            "hits": 6,
+            "false_alarms": 3,
+            "hit_rate": 1.0,
+            "false_alarm_rate": 0.25,
+            "hit_rate_exact": "1",
+            "false_alarm_rate_exact": "1/4"
+          },
+          "H2": {
+            "normal_recordings": 6,
+            "anomaly_recordings": 6,
+            "total_recordings": 12,
+            "hits": 6,
+            "false_alarms": 0,
+            "hit_rate": 1.0,
+            "false_alarm_rate": 0.0,
+            "hit_rate_exact": "1",
+            "false_alarm_rate_exact": "0"
+          }
+        }
+      },
+      {
+        "distance_limit": 0.22,
+        "margin": 0.01,
+        "feasible": true,
+        "min_hit_rate_exact": "1",
+        "mean_far_rate_exact": "1/12",
+        "rooms": {
+          "H1": {
+            "normal_recordings": 6,
+            "anomaly_recordings": 6,
+            "total_recordings": 12,
+            "hits": 6,
+            "false_alarms": 2,
+            "hit_rate": 1.0,
+            "false_alarm_rate": 0.16666666666666666,
+            "hit_rate_exact": "1",
+            "false_alarm_rate_exact": "1/6"
+          },
+          "H2": {
+            "normal_recordings": 6,
+            "anomaly_recordings": 6,
+            "total_recordings": 12,
+            "hits": 6,
+            "false_alarms": 0,
+            "hit_rate": 1.0,
+            "false_alarm_rate": 0.0,
+            "hit_rate_exact": "1",
+            "false_alarm_rate_exact": "0"
+          }
+        }
+      },
+      {
+        "distance_limit": 0.18,
+        "margin": 0.01,
+        "feasible": true,
+        "min_hit_rate_exact": "1",
+        "mean_far_rate_exact": "1/12",
+        "rooms": {
+          "H1": {
+            "normal_recordings": 6,
+            "anomaly_recordings": 6,
+            "total_recordings": 12,
+            "hits": 6,
+            "false_alarms": 2,
+            "hit_rate": 1.0,
+            "false_alarm_rate": 0.16666666666666666,
+            "hit_rate_exact": "1",
+            "false_alarm_rate_exact": "1/6"
+          },
+          "H2": {
+            "normal_recordings": 6,
+            "anomaly_recordings": 6,
+            "total_recordings": 12,
+            "hits": 6,
+            "false_alarms": 0,
+            "hit_rate": 1.0,
+            "false_alarm_rate": 0.0,
+            "hit_rate_exact": "1",
+            "false_alarm_rate_exact": "0"
+          }
+        }
+      },
+      {
+        "distance_limit": 0.16,
+        "margin": 0.02,
+        "feasible": true,
+        "min_hit_rate_exact": "1",
+        "mean_far_rate_exact": "1/12",
+        "rooms": {
+          "H1": {
+            "normal_recordings": 6,
+            "anomaly_recordings": 6,
+            "total_recordings": 12,
+            "hits": 6,
+            "false_alarms": 2,
+            "hit_rate": 1.0,
+            "false_alarm_rate": 0.16666666666666666,
+            "hit_rate_exact": "1",
+            "false_alarm_rate_exact": "1/6"
+          },
+          "H2": {
+            "normal_recordings": 6,
+            "anomaly_recordings": 6,
+            "total_recordings": 12,
+            "hits": 6,
+            "false_alarms": 0,
+            "hit_rate": 1.0,
+            "false_alarm_rate": 0.0,
+            "hit_rate_exact": "1",
+            "false_alarm_rate_exact": "0"
+          }
+        }
+      },
+      {
+        "distance_limit": 0.15,
+        "margin": 0.02,
+        "feasible": true,
+        "min_hit_rate_exact": "1",
+        "mean_far_rate_exact": "1/24",
+        "rooms": {
+          "H1": {
+            "normal_recordings": 6,
+            "anomaly_recordings": 6,
+            "total_recordings": 12,
+            "hits": 6,
+            "false_alarms": 1,
+            "hit_rate": 1.0,
+            "false_alarm_rate": 0.08333333333333333,
+            "hit_rate_exact": "1",
+            "false_alarm_rate_exact": "1/12"
+          },
+          "H2": {
+            "normal_recordings": 6,
+            "anomaly_recordings": 6,
+            "total_recordings": 12,
+            "hits": 6,
+            "false_alarms": 0,
+            "hit_rate": 1.0,
+            "false_alarm_rate": 0.0,
+            "hit_rate_exact": "1",
+            "false_alarm_rate_exact": "0"
+          }
+        }
+      },
+      {
+        "distance_limit": 0.15,
+        "margin": 0.05,
+        "feasible": true,
+        "min_hit_rate_exact": "1",
+        "mean_far_rate_exact": "1/24",
+        "rooms": {
+          "H1": {
+            "normal_recordings": 6,
+            "anomaly_recordings": 6,
+            "total_recordings": 12,
+            "hits": 6,
+            "false_alarms": 1,
+            "hit_rate": 1.0,
+            "false_alarm_rate": 0.08333333333333333,
+            "hit_rate_exact": "1",
+            "false_alarm_rate_exact": "1/12"
+          },
+          "H2": {
+            "normal_recordings": 6,
+            "anomaly_recordings": 6,
+            "total_recordings": 12,
+            "hits": 6,
+            "false_alarms": 0,
+            "hit_rate": 1.0,
+            "false_alarm_rate": 0.0,
+            "hit_rate_exact": "1",
+            "false_alarm_rate_exact": "0"
+          }
+        }
+      },
+      {
+        "distance_limit": 0.14,
+        "margin": 0.02,
+        "feasible": true,
+        "min_hit_rate_exact": "5/6",
+        "mean_far_rate_exact": "1/24",
+        "rooms": {
+          "H1": {
+            "normal_recordings": 6,
+            "anomaly_recordings": 6,
+            "total_recordings": 12,
+            "hits": 6,
+            "false_alarms": 1,
+            "hit_rate": 1.0,
+            "false_alarm_rate": 0.08333333333333333,
+            "hit_rate_exact": "1",
+            "false_alarm_rate_exact": "1/12"
+          },
+          "H2": {
+            "normal_recordings": 6,
+            "anomaly_recordings": 6,
+            "total_recordings": 12,
+            "hits": 5,
+            "false_alarms": 0,
+            "hit_rate": 0.8333333333333334,
+            "false_alarm_rate": 0.0,
+            "hit_rate_exact": "5/6",
+            "false_alarm_rate_exact": "0"
+          }
+        }
+      },
+      {
+        "distance_limit": 0.12,
+        "margin": 0.03,
+        "feasible": true,
+        "min_hit_rate_exact": "5/6",
+        "mean_far_rate_exact": "1/24",
+        "rooms": {
+          "H1": {
+            "normal_recordings": 6,
+            "anomaly_recordings": 6,
+            "total_recordings": 12,
+            "hits": 6,
+            "false_alarms": 1,
+            "hit_rate": 1.0,
+            "false_alarm_rate": 0.08333333333333333,
+            "hit_rate_exact": "1",
+            "false_alarm_rate_exact": "1/12"
+          },
+          "H2": {
+            "normal_recordings": 6,
+            "anomaly_recordings": 6,
+            "total_recordings": 12,
+            "hits": 5,
+            "false_alarms": 0,
+            "hit_rate": 0.8333333333333334,
+            "false_alarm_rate": 0.0,
+            "hit_rate_exact": "5/6",
+            "false_alarm_rate_exact": "0"
+          }
+        }
+      },
+      {
+        "distance_limit": 0.1,
+        "margin": 0.04,
+        "feasible": false,
+        "min_hit_rate_exact": "2/3",
+        "mean_far_rate_exact": "1/24",
+        "rooms": {
+          "H1": {
+            "normal_recordings": 6,
+            "anomaly_recordings": 6,
+            "total_recordings": 12,
+            "hits": 6,
+            "false_alarms": 1,
+            "hit_rate": 1.0,
+            "false_alarm_rate": 0.08333333333333333,
+            "hit_rate_exact": "1",
+            "false_alarm_rate_exact": "1/12"
+          },
+          "H2": {
+            "normal_recordings": 6,
+            "anomaly_recordings": 6,
+            "total_recordings": 12,
+            "hits": 4,
+            "false_alarms": 0,
+            "hit_rate": 0.6666666666666666,
+            "false_alarm_rate": 0.0,
+            "hit_rate_exact": "2/3",
+            "false_alarm_rate_exact": "0"
+          }
+        }
+      }
+    ]
+  },
+  "invariance": {
+    "tolerance": 1e-09,
+    "room_duplicated": "T1",
+    "copies": {
+      "extra_copies_1": {
+        "max_absolute_deviation": 0.0,
+        "max_prototype_coordinate_delta": 0.0,
+        "max_feature_weight_delta": 0.0,
+        "tolerance": 1e-09,
+        "within_tolerance": true,
+        "prototype_deltas": [
+          {
+            "label": "bearing_alarm",
+            "dimension": 0,
+            "abs_delta": 0.0
+          },
+          {
+            "label": "bearing_alarm",
+            "dimension": 1,
+            "abs_delta": 0.0
+          },
+          {
+            "label": "bearing_alarm",
+            "dimension": 2,
+            "abs_delta": 0.0
+          },
+          {
+            "label": "bearing_alarm",
+            "dimension": 3,
+            "abs_delta": 0.0
+          },
+          {
+            "label": "bearing_alarm",
+            "dimension": 4,
+            "abs_delta": 0.0
+          },
+          {
+            "label": "bearing_alarm",
+            "dimension": 5,
+            "abs_delta": 0.0
+          },
+          {
+            "label": "bearing_alarm",
+            "dimension": 6,
+            "abs_delta": 0.0
+          },
+          {
+            "label": "fan_chime",
+            "dimension": 0,
+            "abs_delta": 0.0
+          },
+          {
+            "label": "fan_chime",
+            "dimension": 1,
+            "abs_delta": 0.0
+          },
+          {
+            "label": "fan_chime",
+            "dimension": 2,
+            "abs_delta": 0.0
+          },
+          {
+            "label": "fan_chime",
+            "dimension": 3,
+            "abs_delta": 0.0
+          },
+          {
+            "label": "fan_chime",
+            "dimension": 4,
+            "abs_delta": 0.0
+          },
+          {
+            "label": "fan_chime",
+            "dimension": 5,
+            "abs_delta": 0.0
+          },
+          {
+            "label": "fan_chime",
+            "dimension": 6,
+            "abs_delta": 0.0
+          }
+        ],
+        "weight_deltas": [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "event_signatures_identical": true,
+        "event_differences": []
+      },
+      "extra_copies_3": {
+        "max_absolute_deviation": 0.0,
+        "max_prototype_coordinate_delta": 0.0,
+        "max_feature_weight_delta": 0.0,
+        "tolerance": 1e-09,
+        "within_tolerance": true,
+        "prototype_deltas": [
+          {
+            "label": "bearing_alarm",
+            "dimension": 0,
+            "abs_delta": 0.0
+          },
+          {
+            "label": "bearing_alarm",
+            "dimension": 1,
+            "abs_delta": 0.0
+          },
+          {
+            "label": "bearing_alarm",
+            "dimension": 2,
+            "abs_delta": 0.0
+          },
+          {
+            "label": "bearing_alarm",
+            "dimension": 3,
+            "abs_delta": 0.0
+          },
+          {
+            "label": "bearing_alarm",
+            "dimension": 4,
+            "abs_delta": 0.0
+          },
+          {
+            "label": "bearing_alarm",
+            "dimension": 5,
+            "abs_delta": 0.0
+          },
+          {
+            "label": "bearing_alarm",
+            "dimension": 6,
+            "abs_delta": 0.0
+          },
+          {
+            "label": "fan_chime",
+            "dimension": 0,
+            "abs_delta": 0.0
+          },
+          {
+            "label": "fan_chime",
+            "dimension": 1,
+            "abs_delta": 0.0
+          },
+          {
+            "label": "fan_chime",
+            "dimension": 2,
+            "abs_delta": 0.0
+          },
+          {
+            "label": "fan_chime",
+            "dimension": 3,
+            "abs_delta": 0.0
+          },
+          {
+            "label": "fan_chime",
+            "dimension": 4,
+            "abs_delta": 0.0
+          },
+          {
+            "label": "fan_chime",
+            "dimension": 5,
+            "abs_delta": 0.0
+          },
+          {
+            "label": "fan_chime",
+            "dimension": 6,
+            "abs_delta": 0.0
+          }
+        ],
+        "weight_deltas": [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "event_signatures_identical": true,
+        "event_differences": []
+      }
+    },
+    "full_acceptance_conclusion_identical": true,
+    "conclusion_before": {
+      "status": "released",
+      "block_reason": null,
+      "threshold": [
+        0.15,
+        0.05
+      ],
+      "recordings": [
+        {
+          "room_id": "H1",
+          "recording_id": "h1-normal-00",
+          "hit": false,
+          "false_alarm": true,
+          "events": [
+            [
+              "bearing_alarm",
+              0.0,
+              1.984,
+              0,
+              7936
+            ]
+          ]
+        },
+        {
+          "room_id": "H1",
+          "recording_id": "h1-normal-01",
+          "hit": false,
+          "false_alarm": false,
+          "events": []
+        },
+        {
+          "room_id": "H1",
+          "recording_id": "h1-normal-02",
+          "hit": false,
+          "false_alarm": false,
+          "events": []
+        },
+        {
+          "room_id": "H1",
+          "recording_id": "h1-normal-03",
+          "hit": false,
+          "false_alarm": false,
+          "events": []
+        },
+        {
+          "room_id": "H1",
+          "recording_id": "h1-normal-04",
+          "hit": false,
+          "false_alarm": false,
+          "events": []
+        },
+        {
+          "room_id": "H1",
+          "recording_id": "h1-normal-05",
+          "hit": false,
+          "false_alarm": false,
+          "events": []
+        },
+        {
+          "room_id": "H1",
+          "recording_id": "h1-bearing-00",
+          "hit": true,
+          "false_alarm": false,
+          "events": [
+            [
+              "bearing_alarm",
+              0.464,
+              0.88,
+              1856,
+              3520
+            ]
+          ]
+        },
+        {
+          "room_id": "H1",
+          "recording_id": "h1-bearing-01",
+          "hit": true,
+          "false_alarm": false,
+          "events": [
+            [
+              "bearing_alarm",
+              0.464,
+              0.88,
+              1856,
+              3520
+            ]
+          ]
+        },
+        {
+          "room_id": "H1",
+          "recording_id": "h1-bearing-02",
+          "hit": true,
+          "false_alarm": false,
+          "events": [
+            [
+              "bearing_alarm",
+              0.464,
+              0.88,
+              1856,
+              3520
+            ]
+          ]
+        },
+        {
+          "room_id": "H1",
+          "recording_id": "h1-chime-00",
+          "hit": true,
+          "false_alarm": false,
+          "events": [
+            [
+              "fan_chime",
+              0.464,
+              0.848,
+              1856,
+              3392
+            ]
+          ]
+        },
+        {
+          "room_id": "H1",
+          "recording_id": "h1-chime-01",
+          "hit": true,
+          "false_alarm": false,
+          "events": [
+            [
+              "fan_chime",
+              0.464,
+              0.88,
+              1856,
+              3520
+            ]
+          ]
+        },
+        {
+          "room_id": "H1",
+          "recording_id": "h1-chime-02",
+          "hit": true,
+          "false_alarm": false,
+          "events": [
+            [
+              "fan_chime",
+              0.464,
+              0.848,
+              1856,
+              3392
+            ]
+          ]
+        },
+        {
+          "room_id": "H2",
+          "recording_id": "h2-normal-00",
+          "hit": false,
+          "false_alarm": false,
+          "events": []
+        },
+        {
+          "room_id": "H2",
+          "recording_id": "h2-normal-01",
+          "hit": false,
+          "false_alarm": false,
+          "events": []
+        },
+        {
+          "room_id": "H2",
+          "recording_id": "h2-normal-02",
+          "hit": false,
+          "false_alarm": false,
+          "events": []
+        },
+        {
+          "room_id": "H2",
+          "recording_id": "h2-normal-03",
+          "hit": false,
+          "false_alarm": false,
+          "events": []
+        },
+        {
+          "room_id": "H2",
+          "recording_id": "h2-normal-04",
+          "hit": false,
+          "false_alarm": false,
+          "events": []
+        },
+        {
+          "room_id": "H2",
+          "recording_id": "h2-normal-05",
+          "hit": false,
+          "false_alarm": false,
+          "events": []
+        },
+        {
+          "room_id": "H2",
+          "recording_id": "h2-bearing-00",
+          "hit": true,
+          "false_alarm": false,
+          "events": [
+            [
+              "bearing_alarm",
+              0.464,
+              0.816,
+              1856,
+              3264
+            ]
+          ]
+        },
+        {
+          "room_id": "H2",
+          "recording_id": "h2-bearing-01",
+          "hit": true,
+          "false_alarm": false,
+          "events": [
+            [
+              "bearing_alarm",
+              0.464,
+              0.848,
+              1856,
+              3392
+            ]
+          ]
+        },
+        {
+          "room_id": "H2",
+          "recording_id": "h2-bearing-02",
+          "hit": true,
+          "false_alarm": false,
+          "events": [
+            [
+              "bearing_alarm",
+              0.464,
+              0.848,
+              1856,
+              3392
+            ]
+          ]
+        },
+        {
+          "room_id": "H2",
+          "recording_id": "h2-chime-00",
+          "hit": true,
+          "false_alarm": false,
+          "events": [
+            [
+              "fan_chime",
+              0.464,
+              0.816,
+              1856,
+              3264
+            ]
+          ]
+        },
+        {
+          "room_id": "H2",
+          "recording_id": "h2-chime-01",
+          "hit": true,
+          "false_alarm": false,
+          "events": [
+            [
+              "fan_chime",
+              0.464,
+              0.848,
+              1856,
+              3392
+            ]
+          ]
+        },
+        {
+          "room_id": "H2",
+          "recording_id": "h2-chime-02",
+          "hit": true,
+          "false_alarm": false,
+          "events": [
+            [
+              "fan_chime",
+              0.496,
+              0.848,
+              1984,
+              3392
+            ]
+          ]
+        }
+      ]
+    },
+    "conclusion_after": {
+      "status": "released",
+      "block_reason": null,
+      "threshold": [
+        0.15,
+        0.05
+      ],
+      "recordings": [
+        {
+          "room_id": "H1",
+          "recording_id": "h1-normal-00",
+          "hit": false,
+          "false_alarm": true,
+          "events": [
+            [
+              "bearing_alarm",
+              0.0,
+              1.984,
+              0,
+              7936
+            ]
+          ]
+        },
+        {
+          "room_id": "H1",
+          "recording_id": "h1-normal-01",
+          "hit": false,
+          "false_alarm": false,
+          "events": []
+        },
+        {
+          "room_id": "H1",
+          "recording_id": "h1-normal-02",
+          "hit": false,
+          "false_alarm": false,
+          "events": []
+        },
+        {
+          "room_id": "H1",
+          "recording_id": "h1-normal-03",
+          "hit": false,
+          "false_alarm": false,
+          "events": []
+        },
+        {
+          "room_id": "H1",
+          "recording_id": "h1-normal-04",
+          "hit": false,
+          "false_alarm": false,
+          "events": []
+        },
+        {
+          "room_id": "H1",
+          "recording_id": "h1-normal-05",
+          "hit": false,
+          "false_alarm": false,
+          "events": []
+        },
+        {
+          "room_id": "H1",
+          "recording_id": "h1-bearing-00",
+          "hit": true,
+          "false_alarm": false,
+          "events": [
+            [
+              "bearing_alarm",
+              0.464,
+              0.88,
+              1856,
+              3520
+            ]
+          ]
+        },
+        {
+          "room_id": "H1",
+          "recording_id": "h1-bearing-01",
+          "hit": true,
+          "false_alarm": false,
+          "events": [
+            [
+              "bearing_alarm",
+              0.464,
+              0.88,
+              1856,
+              3520
+            ]
+          ]
+        },
+        {
+          "room_id": "H1",
+          "recording_id": "h1-bearing-02",
+          "hit": true,
+          "false_alarm": false,
+          "events": [
+            [
+              "bearing_alarm",
+              0.464,
+              0.88,
+              1856,
+              3520
+            ]
+          ]
+        },
+        {
+          "room_id": "H1",
+          "recording_id": "h1-chime-00",
+          "hit": true,
+          "false_alarm": false,
+          "events": [
+            [
+              "fan_chime",
+              0.464,
+              0.848,
+              1856,
+              3392
+            ]
+          ]
+        },
+        {
+          "room_id": "H1",
+          "recording_id": "h1-chime-01",
+          "hit": true,
+          "false_alarm": false,
+          "events": [
+            [
+              "fan_chime",
+              0.464,
+              0.88,
+              1856,
+              3520
+            ]
+          ]
+        },
+        {
+          "room_id": "H1",
+          "recording_id": "h1-chime-02",
+          "hit": true,
+          "false_alarm": false,
+          "events": [
+            [
+              "fan_chime",
+              0.464,
+              0.848,
+              1856,
+              3392
+            ]
+          ]
+        },
+        {
+          "room_id": "H2",
+          "recording_id": "h2-normal-00",
+          "hit": false,
+          "false_alarm": false,
+          "events": []
+        },
+        {
+          "room_id": "H2",
+          "recording_id": "h2-normal-01",
+          "hit": false,
+          "false_alarm": false,
+          "events": []
+        },
+        {
+          "room_id": "H2",
+          "recording_id": "h2-normal-02",
+          "hit": false,
+          "false_alarm": false,
+          "events": []
+        },
+        {
+          "room_id": "H2",
+          "recording_id": "h2-normal-03",
+          "hit": false,
+          "false_alarm": false,
+          "events": []
+        },
+        {
+          "room_id": "H2",
+          "recording_id": "h2-normal-04",
+          "hit": false,
+          "false_alarm": false,
+          "events": []
+        },
+        {
+          "room_id": "H2",
+          "recording_id": "h2-normal-05",
+          "hit": false,
+          "false_alarm": false,
+          "events": []
+        },
+        {
+          "room_id": "H2",
+          "recording_id": "h2-bearing-00",
+          "hit": true,
+          "false_alarm": false,
+          "events": [
+            [
+              "bearing_alarm",
+              0.464,
+              0.816,
+              1856,
+              3264
+            ]
+          ]
+        },
+        {
+          "room_id": "H2",
+          "recording_id": "h2-bearing-01",
+          "hit": true,
+          "false_alarm": false,
+          "events": [
+            [
+              "bearing_alarm",
+              0.464,
+              0.848,
+              1856,
+              3392
+            ]
+          ]
+        },
+        {
+          "room_id": "H2",
+          "recording_id": "h2-bearing-02",
+          "hit": true,
+          "false_alarm": false,
+          "events": [
+            [
+              "bearing_alarm",
+              0.464,
+              0.848,
+              1856,
+              3392
+            ]
+          ]
+        },
+        {
+          "room_id": "H2",
+          "recording_id": "h2-chime-00",
+          "hit": true,
+          "false_alarm": false,
+          "events": [
+            [
+              "fan_chime",
+              0.464,
+              0.816,
+              1856,
+              3264
+            ]
+          ]
+        },
+        {
+          "room_id": "H2",
+          "recording_id": "h2-chime-01",
+          "hit": true,
+          "false_alarm": false,
+          "events": [
+            [
+              "fan_chime",
+              0.464,
+              0.848,
+              1856,
+              3392
+            ]
+          ]
+        },
+        {
+          "room_id": "H2",
+          "recording_id": "h2-chime-02",
+          "hit": true,
+          "false_alarm": false,
+          "events": [
+            [
+              "fan_chime",
+              0.496,
+              0.848,
+              1984,
+              3392
+            ]
+          ]
+        }
+      ]
+    },
+    "passed": true
+  },
+  "blocked_scenarios": [
+    {
+      "scenario": "overlap",
+      "manifest": "/workspace/multi_room_acceptance_out/manifest_overlap.json",
+      "report": "/workspace/multi_room_acceptance_out/manifest_overlap_report.json",
+      "status": "blocked",
+      "block_reason": "training_holdout_room_overlap",
+      "block_reasons": [
+        "training_holdout_room_overlap"
+      ],
+      "expected_reason": "training_holdout_room_overlap",
+      "correctly_distinguished": true,
+      "block_details": [
+        {
+          "overlapping_rooms": [
+            "H1"
+          ],
+          "training_rooms": [
+            "H1",
+            "T1",
+            "T2"
+          ],
+          "holdout_rooms": [
+            "H1",
+            "H2"
+          ]
+        }
+      ]
+    },
+    {
+      "scenario": "missing_normal",
+      "manifest": "/workspace/multi_room_acceptance_out/manifest_incomplete-missing-normal.json",
+      "report": "/workspace/multi_room_acceptance_out/manifest_incomplete-missing-normal_report.json",
+      "status": "blocked",
+      "block_reason": "holdout_room_incomplete",
+      "block_reasons": [
+        "holdout_room_incomplete"
+      ],
+      "expected_reason": "holdout_room_incomplete",
+      "correctly_distinguished": true,
+      "block_details": [
+        {
+          "rooms": {
+            "H2": {
+              "missing_reviews": [
+                "normal"
+              ]
+            }
+          }
+        }
+      ]
+    },
+    {
+      "scenario": "missing_anomaly",
+      "manifest": "/workspace/multi_room_acceptance_out/manifest_incomplete-missing-anomaly.json",
+      "report": "/workspace/multi_room_acceptance_out/manifest_incomplete-missing-anomaly_report.json",
+      "status": "blocked",
+      "block_reason": "holdout_room_incomplete",
+      "block_reasons": [
+        "holdout_room_incomplete"
+      ],
+      "expected_reason": "holdout_room_incomplete",
+      "correctly_distinguished": true,
+      "block_details": [
+        {
+          "rooms": {
+            "H2": {
+              "missing_reviews": [
+                "anomaly"
+              ]
+            }
+          }
+        }
+      ]
+    },
+    {
+      "scenario": "no_common_threshold",
+      "manifest": "/workspace/multi_room_acceptance_out/manifest_no_threshold.json",
+      "report": "/workspace/multi_room_acceptance_out/manifest_no_threshold_report.json",
+      "status": "blocked",
+      "block_reason": "no_common_threshold",
+      "block_reasons": [
+        "no_common_threshold"
+      ],
+      "expected_reason": "no_common_threshold",
+      "correctly_distinguished": true,
+      "block_details": [
+        {
+          "candidate_count": 4,
+          "feasible_count": 0,
+          "per_candidate": [
+            {
+              "distance_limit": 0.22,
+              "margin": 0.0,
+              "rooms": {
+                "H1": {
+                  "hit_rate": "1",
+                  "false_alarm_rate": "1/6",
+                  "required_min_hit": "1",
+                  "required_max_far": "0",
+                  "hit_shortfall": "0",
+                  "far_excess": "1/6"
+                },
+                "H2": {
+                  "hit_rate": "1",
+                  "false_alarm_rate": "0",
+                  "required_min_hit": "1",
+                  "required_max_far": "0",
+                  "hit_shortfall": "0",
+                  "far_excess": "0"
+                }
+              }
+            },
+            {
+              "distance_limit": 0.18,
+              "margin": 0.01,
+              "rooms": {
+                "H1": {
+                  "hit_rate": "1",
+                  "false_alarm_rate": "1/6",
+                  "required_min_hit": "1",
+                  "required_max_far": "0",
+                  "hit_shortfall": "0",
+                  "far_excess": "1/6"
+                },
+                "H2": {
+                  "hit_rate": "1",
+                  "false_alarm_rate": "0",
+                  "required_min_hit": "1",
+                  "required_max_far": "0",
+                  "hit_shortfall": "0",
+                  "far_excess": "0"
+                }
+              }
+            },
+            {
+              "distance_limit": 0.14,
+              "margin": 0.02,
+              "rooms": {
+                "H1": {
+                  "hit_rate": "1",
+                  "false_alarm_rate": "1/12",
+                  "required_min_hit": "1",
+                  "required_max_far": "0",
+                  "hit_shortfall": "0",
+                  "far_excess": "1/12"
+                },
+                "H2": {
+                  "hit_rate": "5/6",
+                  "false_alarm_rate": "0",
+                  "required_min_hit": "1",
+                  "required_max_far": "0",
+                  "hit_shortfall": "1/6",
+                  "far_excess": "0"
+                }
+              }
+            },
+            {
+              "distance_limit": 0.1,
+              "margin": 0.04,
+              "rooms": {
+                "H1": {
+                  "hit_rate": "1",
+                  "false_alarm_rate": "1/12",
+                  "required_min_hit": "1",
+                  "required_max_far": "0",
+                  "hit_shortfall": "0",
+                  "far_excess": "1/12"
+                },
+                "H2": {
+                  "hit_rate": "2/3",
+                  "false_alarm_rate": "0",
+                  "required_min_hit": "1",
+                  "required_max_far": "0",
+                  "hit_shortfall": "1/3",
+                  "far_excess": "0"
+                }
+              }
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "checks": {
+    "release_delivered": true,
+    "replay_reproduces_report": true,
+    "duplication_invariance_within_1e-9": true,
+    "blocked_reasons_distinguished": true
+  },
+  "all_checks_pass": true
+}
