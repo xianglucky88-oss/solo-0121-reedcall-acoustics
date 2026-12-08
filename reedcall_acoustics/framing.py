@@ -7,8 +7,12 @@ class Frame:
     start: int
     values: tuple[float, ...]
 
-def cut(samples, width, hop):
+def starts_for(sample_count, width, hop):
     if width < 2 or not 1 <= hop <= width:
         raise ValueError('分析窗或帧步长非法')
+    return range(0, sample_count - width + 1, hop)
+
+
+def cut(samples, width, hop):
     return tuple(Frame(start, samples[start:start + width])
-                 for start in range(0, len(samples) - width + 1, hop))
+                 for start in starts_for(len(samples), width, hop))

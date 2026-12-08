@@ -8,6 +8,8 @@ from math import sin, tau
 from reedcall_acoustics import AnnotatedClip, Event, Signal, detect, evaluate, label_frames, read_wave, train
 
 RATE = 4000
+from datetime import datetime, timedelta, timezone
+from reedcall_acoustics import AlarmRule, Recording, inspect_asset
 
 
 def chirp(freq, seconds):
@@ -32,7 +34,28 @@ def case_data():
     return train(clips), read_wave(wav_source(values))
 
 
+def inspection_demo():
+    started = datetime(2026, 6, 18, 9, tzinfo=timezone.utc)
+    quiet = (0.0,) * 1024
+    model = train((AnnotatedClip('bearing_alarm', Signal(RATE, chirp(375, 0.45))),
+                   AnnotatedClip('fan_chime', Signal(RATE, chirp(1125, 0.45)))))
+    one_call = quiet + chirp(375, 0.32) + quiet
+    pcm = read_wave(wav_source(one_call))
+    recordings = (Recording('mic-a', 'segment-501', 'fan-C7', started, pcm),
+                  Recording('mic-b', 'segment-311', 'fan-C7', started, pcm),
+                  Recording('mic-a', 'segment-502', 'fan-C7', started + timedelta(seconds=2), pcm))
+    report = inspect_asset('fan-C7', model, recordings, window=(started, started + timedelta(seconds=3)),
+                           rules=(AlarmRule('bearing_alarm', 0.20, 2, 0.1),))
+    payload = asdict(report)
+    for incident in payload['incidents']['bearing_alarm']:
+        for key in ('started', 'ended'):
+            incident[key] = incident[key].isoformat()
+    return payload
+
+
 def run(case):
+    if case == 'inspection':
+        return inspection_demo()
     model, signal = case_data()
     if case == 'reject':
         values = (0.0,) * 1024 + chirp(750, 0.33) + (0.0,) * 1024

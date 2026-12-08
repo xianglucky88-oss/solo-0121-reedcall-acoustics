@@ -150,6 +150,11 @@
       "id": "evaluation",
       "path": "reedcall_acoustics/evaluation.py",
       "responsibility": "输出逐类评估、总体指标、已配对索引和平均交并比"
+    },
+    {
+      "id": "inspection",
+      "path": "reedcall_acoustics/inspection.py",
+      "responsibility": "按绝对时基合并多采集器告警和录音覆盖，并判定检修或补录"
     }
   ],
   "workflows": [
@@ -214,6 +219,27 @@
       "success": "输出交并比配对和事件级 P/R/F1",
       "failure": "空匹配返回零指标；异常重叠门限引发 ValueError",
       "verification": "输出交并比配对和事件级 P/R/F1"
+    },
+    {
+      "id": "inspection",
+      "name": "冷凝风机巡检工单判定",
+      "entry": "python3 -m examples.demo inspection",
+      "module_ids": [
+        "inspection",
+        "detection",
+        "analysis_grid",
+        "framing",
+        "events",
+        "wave_input"
+      ],
+      "steps": [
+        "读取带采集时间的录音切片",
+        "投影声事件到巡检窗口",
+        "合并时间覆盖及重复告警，判定检修、监控或补录"
+      ],
+      "success": "同一次告警保留多来源证据，重复出现达到门槛后触发检修",
+      "failure": "短于分析窗的切片不贡献覆盖，重复文件键对应不同录音时拒绝",
+      "verification": "复核双采集器重叠录音、分离告警及异设备录音排除"
     }
   ],
   "complexity": {
@@ -225,7 +251,8 @@
       "使用 Hann 窗减少频域泄漏",
       "从去直流后的波形计算帧均方根",
       "测量一个指定频带中心的归一化频谱功率",
-      "在多个预设区间提取相对频带能量"
+      "在多个预设区间提取相对频带能量",
+      "按绝对时基合并多采集器告警和录音覆盖，并判定检修或补录"
     ]
   }
 }
