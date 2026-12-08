@@ -1,0 +1,231 @@
+{
+  "project_shape": "library",
+  "modules": [
+    {
+      "id": "signal",
+      "path": "reedcall_acoustics/signal.py",
+      "responsibility": "验证单声道离散信号及采样时基"
+    },
+    {
+      "id": "pcm",
+      "path": "reedcall_acoustics/pcm.py",
+      "responsibility": "将有符号 16 位 PCM 解码并聚合多声道"
+    },
+    {
+      "id": "wave_input",
+      "path": "reedcall_acoustics/wave_input.py",
+      "responsibility": "读取 WAV 容器并验证帧数与编码"
+    },
+    {
+      "id": "framing",
+      "path": "reedcall_acoustics/framing.py",
+      "responsibility": "以固定窗和步长将音频切成保留位置的分析帧"
+    },
+    {
+      "id": "window",
+      "path": "reedcall_acoustics/window.py",
+      "responsibility": "使用 Hann 窗减少频域泄漏"
+    },
+    {
+      "id": "energy",
+      "path": "reedcall_acoustics/energy.py",
+      "responsibility": "从去直流后的波形计算帧均方根"
+    },
+    {
+      "id": "goertzel",
+      "path": "reedcall_acoustics/goertzel.py",
+      "responsibility": "测量一个指定频带中心的归一化频谱功率"
+    },
+    {
+      "id": "filterbank",
+      "path": "reedcall_acoustics/filterbank.py",
+      "responsibility": "在多个预设区间提取相对频带能量"
+    },
+    {
+      "id": "crossing",
+      "path": "reedcall_acoustics/crossing.py",
+      "responsibility": "计算波形的过零频率比例"
+    },
+    {
+      "id": "spectral_centroid",
+      "path": "reedcall_acoustics/spectral_centroid.py",
+      "responsibility": "把谱能量的频率质心归一化"
+    },
+    {
+      "id": "flatness",
+      "path": "reedcall_acoustics/flatness.py",
+      "responsibility": "衡量分析频点的一致程度和音调集中度"
+    },
+    {
+      "id": "features",
+      "path": "reedcall_acoustics/features.py",
+      "responsibility": "组合带时间戳的响度和多种音频识别特征"
+    },
+    {
+      "id": "analysis_grid",
+      "path": "reedcall_acoustics/analysis_grid.py",
+      "responsibility": "按配置统一训练和检测的分析时基"
+    },
+    {
+      "id": "training_set",
+      "path": "reedcall_acoustics/training_set.py",
+      "responsibility": "读取每个类别的有声训练向量"
+    },
+    {
+      "id": "centers",
+      "path": "reedcall_acoustics/centers.py",
+      "responsibility": "按类别估计原型中心及观察数量"
+    },
+    {
+      "id": "feature_weights",
+      "path": "reedcall_acoustics/feature_weights.py",
+      "responsibility": "按同类内散布给出有界维度权重"
+    },
+    {
+      "id": "distance",
+      "path": "reedcall_acoustics/distance.py",
+      "responsibility": "计算原型和观察特征之间的加权均方根距离"
+    },
+    {
+      "id": "noise_floor",
+      "path": "reedcall_acoustics/noise_floor.py",
+      "responsibility": "估计当前录音低能量分位的背景水平"
+    },
+    {
+      "id": "decision",
+      "path": "reedcall_acoustics/decision.py",
+      "responsibility": "区分安静、距离过远、模棱两可和具体类别"
+    },
+    {
+      "id": "prototype_model",
+      "path": "reedcall_acoustics/prototype_model.py",
+      "responsibility": "训练并冻结分析参数、类别原型和拒判配置"
+    },
+    {
+      "id": "observed_labels",
+      "path": "reedcall_acoustics/observed_labels.py",
+      "responsibility": "为每帧生成保留时间坐标的分类记录"
+    },
+    {
+      "id": "label_runs",
+      "path": "reedcall_acoustics/label_runs.py",
+      "responsibility": "将同类别连续帧折叠为半开索引段"
+    },
+    {
+      "id": "bridge",
+      "path": "reedcall_acoustics/bridge.py",
+      "responsibility": "用相同类别桥接极短的安静缺口"
+    },
+    {
+      "id": "boundaries",
+      "path": "reedcall_acoustics/boundaries.py",
+      "responsibility": "将帧中心位置映射为半开声音事件区间"
+    },
+    {
+      "id": "events",
+      "path": "reedcall_acoustics/events.py",
+      "responsibility": "按持续时间与帧置信度汇总具备时基的声事件"
+    },
+    {
+      "id": "detection",
+      "path": "reedcall_acoustics/detection.py",
+      "responsibility": "贯通帧推断、安静桥接和事件输出"
+    },
+    {
+      "id": "iou",
+      "path": "reedcall_acoustics/iou.py",
+      "responsibility": "用半开时间区间计算事件交并比"
+    },
+    {
+      "id": "matching",
+      "path": "reedcall_acoustics/matching.py",
+      "responsibility": "按类别和时间重叠做确定性一对一事件匹配"
+    },
+    {
+      "id": "metrics",
+      "path": "reedcall_acoustics/metrics.py",
+      "responsibility": "按命中和缺失的数量汇总事件检测质量"
+    },
+    {
+      "id": "evaluation",
+      "path": "reedcall_acoustics/evaluation.py",
+      "responsibility": "输出逐类评估、总体指标、已配对索引和平均交并比"
+    }
+  ],
+  "workflows": [
+    {
+      "id": "detect",
+      "name": "多类短声识别",
+      "entry": "python3 -m examples.demo detect",
+      "module_ids": [
+        "wave_input",
+        "pcm",
+        "analysis_grid",
+        "prototype_model",
+        "detection",
+        "events"
+      ],
+      "steps": [
+        "从 WAV 解码",
+        "提取帧特征",
+        "原型推断",
+        "组装时间事件"
+      ],
+      "success": "输出两类可识别短鸣声和起止秒数",
+      "failure": "频带不受支持时拒绝分析",
+      "verification": "输出两类可识别短鸣声和起止秒数"
+    },
+    {
+      "id": "reject",
+      "name": "背景与未知类别拒判",
+      "entry": "python3 -m examples.demo reject",
+      "module_ids": [
+        "training_set",
+        "feature_weights",
+        "decision",
+        "observed_labels",
+        "noise_floor"
+      ],
+      "steps": [
+        "校准原型",
+        "估计背景门限",
+        "对异常声拒判"
+      ],
+      "success": "输出本底静音与未知声音的帧拒判原因",
+      "failure": "错误的训练标签或阈值引发 ValueError",
+      "verification": "输出本底静音与未知声音的帧拒判原因"
+    },
+    {
+      "id": "evaluate",
+      "name": "事件级评估",
+      "entry": "python3 -m examples.demo evaluate",
+      "module_ids": [
+        "detection",
+        "events",
+        "matching",
+        "metrics",
+        "evaluation"
+      ],
+      "steps": [
+        "识别确定性合成信号",
+        "与标注配对",
+        "逐类汇总"
+      ],
+      "success": "输出交并比配对和事件级 P/R/F1",
+      "failure": "空匹配返回零指标；异常重叠门限引发 ValueError",
+      "verification": "输出交并比配对和事件级 P/R/F1"
+    }
+  ],
+  "complexity": {
+    "mechanisms": [
+      "验证单声道离散信号及采样时基",
+      "将有符号 16 位 PCM 解码并聚合多声道",
+      "读取 WAV 容器并验证帧数与编码",
+      "以固定窗和步长将音频切成保留位置的分析帧",
+      "使用 Hann 窗减少频域泄漏",
+      "从去直流后的波形计算帧均方根",
+      "测量一个指定频带中心的归一化频谱功率",
+      "在多个预设区间提取相对频带能量"
+    ]
+  }
+}

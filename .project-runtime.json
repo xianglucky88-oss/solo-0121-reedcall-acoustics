@@ -1,0 +1,23 @@
+{
+  "project_shape": "library",
+  "language": "Python",
+  "source_extensions": [
+    ".py"
+  ],
+  "testing": "deferred",
+  "build_command": "python3 -m compileall -q reedcall_acoustics examples",
+  "workflow_checks": [
+    {
+      "workflow_id": "detect",
+      "command": "python3 -m examples.demo detect"
+    },
+    {
+      "workflow_id": "reject",
+      "command": "python3 -m examples.demo reject"
+    },
+    {
+      "workflow_id": "evaluate",
+      "command": "python3 -m examples.demo evaluate"
+    }
+  ]
+}
